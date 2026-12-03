@@ -1,6 +1,351 @@
 {
-  "lastUpdated": "2026-12-02T09:57:28.638Z",
+  "lastUpdated": "2026-12-03T14:19:13.697Z",
   "items": [
+    {
+      "id": "ryutsuu-1b896e06",
+      "title": "くら寿司／さいたま市浦和区「コミュニティプラザ・コルソ」に新店舗オープン",
+      "url": "https://www.ryutsuu.biz/store/s120376.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-03",
+      "tags": [
+        "オープン",
+        "新店"
+      ]
+    },
+    {
+      "id": "ryutsuu-6830aaa5",
+      "title": "イオンモール三光／オフプライスチェーン「アエナ」大分県初出店",
+      "url": "https://www.ryutsuu.biz/store/s120314.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-03",
+      "tags": [
+        "イオン",
+        "モール",
+        "出店"
+      ]
+    },
+    {
+      "id": "ryutsuu-7520fa92",
+      "title": "イオンリテール・花王・コーセー／化粧品プラ容器の水平リサイクル27年1月本格実装",
+      "url": "https://www.ryutsuu.biz/strategy/s120377.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "経営",
+      "date": "2026-12-03",
+      "tags": [
+        "イオン",
+        "化粧品"
+      ]
+    },
+    {
+      "id": "ryutsuu-886e6f36",
+      "title": "まいばすけっと／ビッグサイズやファミリーサイズなど19品目を値下げ",
+      "url": "https://www.ryutsuu.biz/commodity/s120313.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "商品",
+      "date": "2026-12-03",
+      "tags": [
+        "値下げ"
+      ]
+    },
+    {
+      "id": "ryutsuu-70eeedea",
+      "title": "オンデーズ／12月は「OWNDAYS 吉祥寺マルイ店」など5店舗オープン",
+      "url": "https://www.ryutsuu.biz/store/s120371.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-03",
+      "tags": [
+        "オープン"
+      ]
+    },
+    {
+      "id": "ryutsuu-122b54f0",
+      "title": "ジャック イン ザ ドーナツ／12月上旬に東京・神奈川で新規2店舗オープン",
+      "url": "https://www.ryutsuu.biz/store/s120372.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-03",
+      "tags": [
+        "オープン"
+      ]
+    },
+    {
+      "id": "diamond-14d34ba2",
+      "title": "業績好調のマミーマートが神奈川に進出「生鮮市場TOPトナリエ久里浜店」の売場をレポート",
+      "url": "https://diamond-rm.net/store/565430/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-03",
+      "tags": [
+        "生鮮"
+      ]
+    },
+    {
+      "id": "diamond-2266a74e",
+      "title": "30年越しの開業！「イオンモール伊達」に見る物販から体験へと進化するモール戦略",
+      "url": "https://diamond-rm.net/store/565874/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-03",
+      "tags": [
+        "イオン",
+        "モール",
+        "開業"
+      ]
+    },
+    {
+      "id": "diamond-eab53a81",
+      "title": "生鮮と総菜の圧倒的な品揃えで激戦区に挑む！「アルプラフーズマーケット高岡」の売場を徹底解説",
+      "url": "https://diamond-rm.net/store/565904/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-03",
+      "tags": [
+        "生鮮"
+      ]
+    },
+    {
+      "id": "diamond-78ccf009",
+      "title": "【大店立地法速報】ベイシアが約4年ぶりに茨城県に大型店を出店！ 道の駅の併設構想も",
+      "url": "https://diamond-rm.net/store/566021/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-03",
+      "tags": [
+        "ベイシア",
+        "出店"
+      ]
+    },
+    {
+      "id": "diamond-9f791df3",
+      "title": "値上げ時代の頼れる味方？東急ストアで購入した「Vマーク」5品を本音レビュー",
+      "url": "https://diamond-rm.net/sales-promotion/pb/565438/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-03",
+      "tags": [
+        "値上げ"
+      ]
+    },
+    {
+      "id": "diamond-8436fa9b",
+      "title": "第２３５回　渥美俊一、読売新聞社を去る",
+      "url": "https://diamond-rm.net/life-career/546379/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "diamond-5281eadb",
+      "title": "【動画】特集担当記者が語る「静かな逆襲」の全貌！ミスターマックスに大変化！？",
+      "url": "https://diamond-rm.net/management/565607/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "diamond-3c43e620",
+      "title": "再考！店長が「店舗運営責任者」として持つべき心構え",
+      "url": "https://diamond-rm.net/management/marketing/564595/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "ssnp-9757bcb1",
+      "title": "【ファーストキッチン】3種のチーズを使った冬限定バーガー3品を発売、ダブルやチキン竜田も\n\t\t\t\t\t\t\t\t\t\t\t\tファーストキッチン(競馬場店を除く)は、12月10日から、3種のチーズを使用した濃厚な「プレミアムチーズバーガー」など3品を冬季限定で販売する。販売期間は、2027年2月中旬までを予定している。 【「プレミアムチーズバー...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/714644/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "ssnp-3546d056",
+      "title": "第一弾2,500セットが早期完売、UCC『コーヒー福袋2027』第二弾を緊急発売\n\t\t\t\t\t\t\t\t\t\t\t\tUCC上島珈琲は、2026年12月3日16時から、UCC公式オンラインストアで『コーヒー福袋2027第二弾』全3種を数量限定で販売開始した。 11月12日から予約を受け付けていた第一弾は、「UCC福袋」3種計2,000セ...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/beverage/714635/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "飲料",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "ssnp-87cfc198",
+      "title": "ブラックタイガーをバジル&ガーリックの2種の味で!ビッグボーイ・ヴィクトリアステーション「殻付き大海老の香味グリルフェア」開催\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/714624/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "ssnp-b24a6c7e",
+      "title": "【ゼッテリア】冬限定「ミートパイ」発売、濃厚ミートソースをサクサクのパイ生地で包んだ新商品\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/714619/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "ssnp-77b68a85",
+      "title": "北海道で人気の鶏白湯ラーメン店が東京駅に期間限定で出店\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/noodles/714612/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "noodles",
+      "date": "2026-12-03",
+      "tags": [
+        "出店"
+      ]
+    },
+    {
+      "id": "ssnp-5a986bc1",
+      "title": "【イケア】冬の限定メニューを展開、「チーズスイーツフェア」も実施\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/distribution/714608/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "流通",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "ssnp-916681b8",
+      "title": "昨年は4日で完売!「焼肉 一心たん助」から最大約57%OFF･総量5kg超の牛タン福袋が12月5日登場\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/714592/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "ssnp-03d7f242",
+      "title": "三島食品の「人のお名前のようなシリーズ」７品がネーミング大賞優秀賞を受賞、審査委員長は爆笑問題の太田光さん\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/seasoning/714578/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "調味料",
+      "date": "2026-12-03",
+      "tags": [
+        "食品"
+      ]
+    },
+    {
+      "id": "ssnp-26890aeb",
+      "title": "【製油企業の役員に聞く】昭和産業･小山征信常務執行役員ビジネスプランニング部フィード事業部担当フード事業部長、価格改定は引き続き丁寧に取り組む\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/soy/714575/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "大豆",
+      "date": "2026-12-03",
+      "tags": [
+        "価格改定"
+      ]
+    },
+    {
+      "id": "ssnp-336a0c53",
+      "title": "ケーキがのったパフェや店内焼き上げワッフルも！ココスが「キャラメルフェア」を開催\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/714555/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "ssnp-f13cbcae",
+      "title": "松屋「炙り中落カルビ丼」1,280円を新発売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/714567/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-03",
+      "tags": [
+        "松屋"
+      ]
+    },
+    {
+      "id": "ssnp-b9b465a0",
+      "title": "【ファミマ】「ピエール・エルメ アンソロジー」監修スイーツ第6弾を展開、エクレア・ケーキ・アイスの全3品を発売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/distribution/714546/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "流通",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "ssnp-94cdd092",
+      "title": "四六時中、2200円の「2027四六の福袋」発売　4000円相当の食事割引券と会津産新米1.5kg入り\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/714501/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "id": "ssnp-bce911d7",
+      "title": "ビッグボーイ、クリスマス限定サラダバーを展開　ツリー型ポテトサラダやチョコプリン、アプリで割引も\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/714470/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-03",
+      "tags": [
+        "アプリ"
+      ]
+    },
+    {
+      "id": "ryutsuu-e67e4c4e",
+      "title": "京王聖蹟桜ヶ丘SC／B館に新たな食品・ギフトゾーン27年1月新設、ゴンチャなど出店",
+      "url": "https://www.ryutsuu.biz/store/s120278.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-02",
+      "tags": [
+        "SC",
+        "食品",
+        "出店"
+      ]
+    },
+    {
+      "id": "ryutsuu-6236757f",
+      "title": "東京都立川市／「GREEN SPRINGS」にムレスナティーなど2店舗27年春オープン",
+      "url": "https://www.ryutsuu.biz/store/s120274.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-02",
+      "tags": [
+        "オープン"
+      ]
+    },
     {
       "id": "ryutsuu-f322a9c2",
       "title": "ミサワホーム／大阪府門真市のタワマン下層部に「アスマチ古川橋」27年春オープン",
@@ -64,30 +409,14 @@
       ]
     },
     {
-      "id": "ryutsuu-96892832",
-      "title": "コメリ／11月の既存店売上高0.6％減、雨で屋外補修資材の販売低調",
-      "url": "https://www.ryutsuu.biz/sales/s120272.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "売上",
-      "date": "2026-12-02",
-      "tags": [
-        "コメリ",
-        "売上高"
-      ]
-    },
-    {
-      "id": "ryutsuu-3fe27e14",
-      "title": "コーナン商事／東京都練馬区に「コーナンPRO 練馬土支田店」12月2日オープン",
-      "url": "https://www.ryutsuu.biz/store/s120172.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
+      "id": "diamond-32e9ebf7",
+      "title": "ドンキはOlympicをどう変える？売上6割増をめざす「高井戸店」の売場づくり",
+      "url": "https://diamond-rm.net/store/565575/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
       "category": "店舗",
       "date": "2026-12-02",
-      "tags": [
-        "コーナン",
-        "オープン"
-      ]
+      "tags": []
     },
     {
       "id": "diamond-d8052f71",
@@ -100,30 +429,6 @@
       "tags": [
         "トライアル",
         "西友"
-      ]
-    },
-    {
-      "id": "diamond-32e9ebf7",
-      "title": "ドンキはOlympicをどう変える？売上6割増をめざす「高井戸店」の売場づくり",
-      "url": "https://diamond-rm.net/store/565575/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-02",
-      "tags": []
-    },
-    {
-      "id": "diamond-3defeef0",
-      "title": "デリッシュキッチンがスーパーを席巻！1万台強のデジタルサイネージで稼ぐリテールメディア戦略",
-      "url": "https://diamond-rm.net/management/563925/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-02",
-      "tags": [
-        "リテールメディア",
-        "スーパー",
-        "デジタル"
       ]
     },
     {
@@ -151,6 +456,20 @@
       ]
     },
     {
+      "id": "diamond-3defeef0",
+      "title": "デリッシュキッチンがスーパーを席巻！1万台強のデジタルサイネージで稼ぐリテールメディア戦略",
+      "url": "https://diamond-rm.net/management/563925/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-02",
+      "tags": [
+        "リテールメディア",
+        "スーパー",
+        "デジタル"
+      ]
+    },
+    {
       "id": "diamond-d179d5a7",
       "title": "小売業が持つ「データ」で事業ポートフォリオを強化する手法",
       "url": "https://diamond-rm.net/management/businessplan/564594/",
@@ -162,7 +481,7 @@
     },
     {
       "id": "ssnp-cc41678c",
-      "title": "ローソン、ロボット調理のできたてラーメン5品を発売　399円から、注文後に店内調理し約5～10分で提供\n\t\t\t\t\t\t\t\t\t\t\t\tローソンは12月3日から順次、調理ロボット「鍋さばきロボ」を使用したラーメン5品を、東京都・神奈川県の計3店舗で販売する。価格は税込399円～699円。注文を受けてから店内の厨房で調理し、出来たての商品を提供する。 ■販...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "ローソン、ロボット調理のできたてラーメン5品を発売　399円から、注文後に店内調理し約5～10分で提供\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/distribution/714522/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -175,7 +494,7 @@
     },
     {
       "id": "ssnp-205df031",
-      "title": "ミニストップ初の“おしるこ×ソフトクリーム”スイーツ発売、北海道産あずき使用の「もち入り おしるこ(つぶ)」\n\t\t\t\t\t\t\t\t\t\t\t\tミニストップは、北海道産あずき使用の「もち入り おしるこ(つぶ)」を、2026年12月4日から国内のミニストップ店舗で発売する。 【「もち入り おしるこ(つぶ)」の画像はこちら】 おしることソフトクリームを組み合わせたス...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "ミニストップ初の“おしるこ×ソフトクリーム”スイーツ発売、北海道産あずき使用の「もち入り おしるこ(つぶ)」\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/distribution/714489/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -350,19 +669,29 @@
       ]
     },
     {
-      "id": "ryutsuu-0d008bbb",
-      "title": "PPIH／「MEGAドン・キホーテ Olympic 高井戸店」オープン、非食品で若年層狙う",
-      "url": "https://www.ryutsuu.biz/report/s120141.html",
+      "id": "ryutsuu-96892832",
+      "title": "コメリ／11月の既存店売上高0.6％減、雨で屋外補修資材の販売低調",
+      "url": "https://www.ryutsuu.biz/sales/s120272.html",
       "source": "ryutsuu",
       "sourceName": "流通ニュース",
-      "category": "report",
-      "date": "2026-12-01",
+      "category": "売上",
+      "date": "2026-12-02",
       "tags": [
-        "詳報",
-        "ドン・キホーテ",
-        "PPIH",
-        "オープン",
-        "食品"
+        "コメリ",
+        "売上高"
+      ]
+    },
+    {
+      "id": "ryutsuu-3fe27e14",
+      "title": "コーナン商事／東京都練馬区に「コーナンPRO 練馬土支田店」12月2日オープン",
+      "url": "https://www.ryutsuu.biz/store/s120172.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-02",
+      "tags": [
+        "コーナン",
+        "オープン"
       ]
     },
     {
@@ -394,18 +723,6 @@
       ]
     },
     {
-      "id": "ryutsuu-e0f3f30f",
-      "title": "カクヤス／埼玉県に新業態「暮らしのミカタ マジヤス 川口東領家店」オープン",
-      "url": "https://www.ryutsuu.biz/store/s120179.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-01",
-      "tags": [
-        "オープン"
-      ]
-    },
-    {
       "id": "ryutsuu-5ff71fd4",
       "title": "カクヤス／名古屋エリアに進出、27年3月から配達開始",
       "url": "https://www.ryutsuu.biz/strategy/s120116.html",
@@ -427,30 +744,6 @@
         "PR",
         "AI"
       ]
-    },
-    {
-      "id": "diamond-fcd7836f",
-      "title": "西友改革が想定超！トライアルHDが早くも中計を上方修正、次なるM&Aも視野に",
-      "url": "https://diamond-rm.net/management/565601/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-01",
-      "tags": [
-        "トライアル",
-        "M&A",
-        "西友"
-      ]
-    },
-    {
-      "id": "diamond-e5df267d",
-      "title": "15万個売れた“名物スイーツ”を進化！「ロビン・フッド」首都圏攻略の新兵器",
-      "url": "https://diamond-rm.net/sales-promotion/565561/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-01",
-      "tags": []
     },
     {
       "id": "diamond-649c64ee",
@@ -475,50 +768,17 @@
       "tags": []
     },
     {
-      "id": "diamond-5f65098a",
-      "title": "第２３３回　日本チェーンストア協会、発足",
-      "url": "https://diamond-rm.net/life-career/546377/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-01",
-      "tags": []
-    },
-    {
-      "id": "diamond-41199cb2",
-      "title": "太子食品工業、豆腐バー累計2,400万本の次は「豆腐ソーセージ」",
-      "url": "https://diamond-rm.net/promotion/pr/565409/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "promotion",
-      "date": "2026-12-01",
-      "tags": [
-        "食品"
-      ]
-    },
-    {
-      "id": "diamond-d56424e1",
-      "title": "【DCS最新号】12月01日号は「サミット「得体の知れない強さ」の正体」",
-      "url": "https://diamond-rm.net/management/565252/",
+      "id": "diamond-fcd7836f",
+      "title": "西友改革が想定超！トライアルHDが早くも中計を上方修正、次なるM&Aも視野に",
+      "url": "https://diamond-rm.net/management/565601/",
       "source": "diamond-chain",
       "sourceName": "DCS",
       "category": "経営戦略",
       "date": "2026-12-01",
       "tags": [
-        "サミット"
-      ]
-    },
-    {
-      "id": "diamond-21eca589",
-      "title": "バローグループ入りで大変身！ドミー・竹之内社長が語る9年ぶりの新店への思いと再成長への道筋",
-      "url": "https://diamond-rm.net/management/topinterview/564914/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-01",
-      "tags": [
-        "新店",
-        "社長"
+        "トライアル",
+        "M&A",
+        "西友"
       ]
     },
     {
@@ -561,6 +821,16 @@
       ]
     },
     {
+      "id": "diamond-e5df267d",
+      "title": "15万個売れた“名物スイーツ”を進化！「ロビン・フッド」首都圏攻略の新兵器",
+      "url": "https://diamond-rm.net/sales-promotion/565561/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-01",
+      "tags": []
+    },
+    {
       "id": "diamond-d019b8cd",
       "title": "ローソン、ゴディバ監修商品18品を発売【週刊コンビニニュース】",
       "url": "https://diamond-rm.net/sales-promotion/565492/",
@@ -571,6 +841,18 @@
       "tags": [
         "ローソン",
         "コンビニ"
+      ]
+    },
+    {
+      "id": "diamond-41199cb2",
+      "title": "太子食品工業、豆腐バー累計2,400万本の次は「豆腐ソーセージ」",
+      "url": "https://diamond-rm.net/promotion/pr/565409/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "promotion",
+      "date": "2026-12-01",
+      "tags": [
+        "食品"
       ]
     },
     {
@@ -607,7 +889,7 @@
     },
     {
       "id": "ssnp-857e7716",
-      "title": "ロイヤルホスト、冷凍洋食の「福袋2027」2種類を発売　ドリア・グラタン10パック入りは8900円\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "ロイヤルホスト デリ、冷凍洋食の「福袋2027」2種類を発売　ドリア・グラタン10パック入りは8900円\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/foodservice/714225/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -847,6 +1129,69 @@
       "tags": []
     },
     {
+      "id": "ryutsuu-0d008bbb",
+      "title": "PPIH／「MEGAドン・キホーテ Olympic 高井戸店」オープン、非食品で若年層狙う",
+      "url": "https://www.ryutsuu.biz/report/s120141.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "report",
+      "date": "2026-12-01",
+      "tags": [
+        "詳報",
+        "ドン・キホーテ",
+        "PPIH",
+        "オープン",
+        "食品"
+      ]
+    },
+    {
+      "id": "ryutsuu-e0f3f30f",
+      "title": "カクヤス／埼玉県に新業態「暮らしのミカタ マジヤス 川口東領家店」オープン",
+      "url": "https://www.ryutsuu.biz/store/s120179.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-01",
+      "tags": [
+        "オープン"
+      ]
+    },
+    {
+      "id": "diamond-5f65098a",
+      "title": "第２３３回　日本チェーンストア協会、発足",
+      "url": "https://diamond-rm.net/life-career/546377/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-01",
+      "tags": []
+    },
+    {
+      "id": "diamond-d56424e1",
+      "title": "【DCS最新号】12月01日号は「サミット「得体の知れない強さ」の正体」",
+      "url": "https://diamond-rm.net/management/565252/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-01",
+      "tags": [
+        "サミット"
+      ]
+    },
+    {
+      "id": "diamond-21eca589",
+      "title": "バローグループ入りで大変身！ドミー・竹之内社長が語る9年ぶりの新店への思いと再成長への道筋",
+      "url": "https://diamond-rm.net/management/topinterview/564914/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-01",
+      "tags": [
+        "新店",
+        "社長"
+      ]
+    },
+    {
       "id": "ryutsuu-ab7de936",
       "title": "ブロンコビリー／東京・恵比寿に新業態「BB CAMP」オープン、薪火料理を提供",
       "url": "https://www.ryutsuu.biz/store/s120178.html",
@@ -914,54 +1259,6 @@
       "date": "2026-11-30",
       "tags": [
         "買収"
-      ]
-    },
-    {
-      "id": "diamond-6943c0cf",
-      "title": "速報！ドンキの食品強化型「ロビン・フッド」が東京初上陸！売場づくりを解説",
-      "url": "https://diamond-rm.net/store/565445/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-11-30",
-      "tags": [
-        "食品"
-      ]
-    },
-    {
-      "id": "diamond-2011a75c",
-      "title": "「マルエツ新糀谷店」、大型改装で鮮魚売場を一新！バローの東京進出を迎え撃つ",
-      "url": "https://diamond-rm.net/store/newstorereport/564598/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-11-30",
-      "tags": [
-        "マルエツ",
-        "鮮魚",
-        "改装"
-      ]
-    },
-    {
-      "id": "diamond-2fba511c",
-      "title": "東京でも「ディスティネーション」になるか？都内1号店「バロー本羽田店」の売場を徹底解説",
-      "url": "https://diamond-rm.net/store/newstorereport/564597/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-11-30",
-      "tags": []
-    },
-    {
-      "id": "diamond-c810d716",
-      "title": "鮮度とローカライズで勝つ！「イオンスタイルひたち野うしく」の売場づくりを徹底レポート",
-      "url": "https://diamond-rm.net/store/newstorereport/565290/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-11-30",
-      "tags": [
-        "イオン"
       ]
     },
     {
@@ -1231,6 +1528,54 @@
       "category": "foodservice",
       "date": "2026-11-30",
       "tags": []
+    },
+    {
+      "id": "diamond-6943c0cf",
+      "title": "速報！ドンキの食品強化型「ロビン・フッド」が東京初上陸！売場づくりを解説",
+      "url": "https://diamond-rm.net/store/565445/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-11-30",
+      "tags": [
+        "食品"
+      ]
+    },
+    {
+      "id": "diamond-2011a75c",
+      "title": "「マルエツ新糀谷店」、大型改装で鮮魚売場を一新！バローの東京進出を迎え撃つ",
+      "url": "https://diamond-rm.net/store/newstorereport/564598/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-11-30",
+      "tags": [
+        "マルエツ",
+        "鮮魚",
+        "改装"
+      ]
+    },
+    {
+      "id": "diamond-2fba511c",
+      "title": "東京でも「ディスティネーション」になるか？都内1号店「バロー本羽田店」の売場を徹底解説",
+      "url": "https://diamond-rm.net/store/newstorereport/564597/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-11-30",
+      "tags": []
+    },
+    {
+      "id": "diamond-c810d716",
+      "title": "鮮度とローカライズで勝つ！「イオンスタイルひたち野うしく」の売場づくりを徹底レポート",
+      "url": "https://diamond-rm.net/store/newstorereport/565290/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-11-30",
+      "tags": [
+        "イオン"
+      ]
     },
     {
       "id": "ryutsuu-4d7eb3e8",
@@ -1533,19 +1878,6 @@
       ]
     },
     {
-      "id": "diamond-ebe2468a",
-      "title": "サミットの独自性の源泉！「全ライフステージに伴走」するMD戦略",
-      "url": "https://diamond-rm.net/sales-promotion/product-strategy/564610/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-11-28",
-      "tags": [
-        "サミット",
-        "ライフ"
-      ]
-    },
-    {
       "id": "diamond-837d5fee",
       "title": "連続増収増益ランキングTOP3！第1位はギネス世界記録のあの企業！",
       "url": "https://diamond-rm.net/retaildata/565311/",
@@ -1567,6 +1899,19 @@
       "category": "菓子",
       "date": "2026-11-28",
       "tags": []
+    },
+    {
+      "id": "diamond-ebe2468a",
+      "title": "サミットの独自性の源泉！「全ライフステージに伴走」するMD戦略",
+      "url": "https://diamond-rm.net/sales-promotion/product-strategy/564610/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-11-28",
+      "tags": [
+        "サミット",
+        "ライフ"
+      ]
     },
     {
       "id": "diamond-b5c002cc",
@@ -1614,18 +1959,6 @@
       "date": "2026-11-28",
       "tags": [
         "ホームセンター"
-      ]
-    },
-    {
-      "id": "ryutsuu-8a38bb11",
-      "title": "吉野家HD／ダチョウ事業を売却、成長事業に経営資源を配分",
-      "url": "https://www.ryutsuu.biz/strategy/s112745.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "経営",
-      "date": "2026-11-27",
-      "tags": [
-        "吉野家"
       ]
     },
     {
@@ -1839,6 +2172,18 @@
       "category": "流通",
       "date": "2026-11-27",
       "tags": []
+    },
+    {
+      "id": "ryutsuu-8a38bb11",
+      "title": "吉野家HD／ダチョウ事業を売却、成長事業に経営資源を配分",
+      "url": "https://www.ryutsuu.biz/strategy/s112745.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "経営",
+      "date": "2026-11-27",
+      "tags": [
+        "吉野家"
+      ]
     },
     {
       "id": "ssnp-605370f4",
@@ -2102,19 +2447,6 @@
       ]
     },
     {
-      "id": "ryutsuu-be8b0d15",
-      "title": "イオン／不動産再生を強化、客数と収益力を高めるCRE戦略を推進",
-      "url": "https://www.ryutsuu.biz/strategy/s112612.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "経営",
-      "date": "2026-11-26",
-      "tags": [
-        "注目",
-        "イオン"
-      ]
-    },
-    {
       "id": "ryutsuu-9bf0f0fd",
       "title": "清涼飲料 売上ランキング／10月1位は「サントリー天然水 きりっと果実 2種のぶどう＆もも」",
       "url": "https://www.ryutsuu.biz/pos/s112671.html",
@@ -2233,6 +2565,19 @@
       "date": "2026-11-26",
       "tags": [
         "AI"
+      ]
+    },
+    {
+      "id": "ryutsuu-be8b0d15",
+      "title": "イオン／不動産再生を強化、客数と収益力を高めるCRE戦略を推進",
+      "url": "https://www.ryutsuu.biz/strategy/s112612.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "経営",
+      "date": "2026-11-26",
+      "tags": [
+        "注目",
+        "イオン"
       ]
     },
     {
@@ -2568,18 +2913,6 @@
       ]
     },
     {
-      "id": "ryutsuu-7b80311c",
-      "title": "シャトレーゼ／冷凍デリカ事業を本格展開、カレー・ピザなど3年で20品目投入へ",
-      "url": "https://www.ryutsuu.biz/strategy/s112544.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "経営",
-      "date": "2026-11-25",
-      "tags": [
-        "注目"
-      ]
-    },
-    {
       "id": "diamond-15258fea",
       "title": "新免税制度で小売業はどう変わる？ドンキ・ヨドバシのインバウンド戦略を分析",
       "url": "https://diamond-rm.net/market/visitjapan/563880/",
@@ -2602,6 +2935,18 @@
       "date": "2026-11-25",
       "tags": [
         "EC"
+      ]
+    },
+    {
+      "id": "ryutsuu-7b80311c",
+      "title": "シャトレーゼ／冷凍デリカ事業を本格展開、カレー・ピザなど3年で20品目投入へ",
+      "url": "https://www.ryutsuu.biz/strategy/s112544.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "経営",
+      "date": "2026-11-25",
+      "tags": [
+        "注目"
       ]
     },
     {
@@ -2981,19 +3326,6 @@
       ]
     },
     {
-      "id": "diamond-bd04864f",
-      "title": "【動画】11月3週目の注目ニュースまとめ、多くの新店がオープン",
-      "url": "https://diamond-rm.net/management/businessplan/564767/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-11-24",
-      "tags": [
-        "オープン",
-        "新店"
-      ]
-    },
-    {
       "id": "diamond-f469beae",
       "title": "マミーマートHDが新中計を発表　1兆円企業めざし新規出店とM&Aに本腰",
       "url": "https://diamond-rm.net/market/accounting/564793/",
@@ -3046,6 +3378,19 @@
       "date": "2026-11-24",
       "tags": [
         "AI"
+      ]
+    },
+    {
+      "id": "diamond-bd04864f",
+      "title": "【動画】11月3週目の注目ニュースまとめ、多くの新店がオープン",
+      "url": "https://diamond-rm.net/management/businessplan/564767/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-11-24",
+      "tags": [
+        "オープン",
+        "新店"
       ]
     },
     {
@@ -3113,353 +3458,6 @@
       "date": "2026-11-24",
       "tags": [
         "菓子"
-      ]
-    },
-    {
-      "id": "ssnp-dc596d73",
-      "title": "ビアードパパ『名探偵プリキュア！』コラボシュー　紙製コースター・缶バッジ付きで販売、いちごミルククリーム入り\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/snack/712957/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "菓子",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-afc5acf2",
-      "title": "【かっぱ寿司】国産活〆寒ぶり全10品を発売、柚子ポン酢や島寿司風など税込110円から\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/712943/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-274f988d",
-      "title": "1年分の「0秒レモンサワー」60分無料パスポートが当たる　22店舗で宝くじキャンペーン【ときわ亭】\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/712930/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-01ef8e6b",
-      "title": "紀ノ国屋「まとまる保冷バッグ」ラージサイズにオンライン限定カラー全6色が登場！\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/distribution/712897/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "流通",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-96e84e01",
-      "title": "【バーガーキング】大容量パック「ビッグバーレル」冬限定2種発売、骨付きチキン24ピース入りも\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/712917/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-5da29923",
-      "title": "第67回全国味噌鑑評会表彰式を開催、一般公開展示には約100人以上来場\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/soy/712891/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "大豆",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-30843ad5",
-      "title": "マクドナルド「福袋2027」4200円で最大4260円分の無料券付き　PLAZA初コラボ、ポテト型ブランケットも\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/712822/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-11-24",
-      "tags": [
-        "マクドナルド"
-      ]
-    },
-    {
-      "id": "ssnp-3347ead3",
-      "title": "【ゴンチャ新作】華やかな香りの「あまおう和紅茶」全4種を発売！あまおう＆ほうじ茶クッキーも\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/712851/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-7db2bae3",
-      "title": "【ジョリーパスタ】冬の定番「窯焼きチーズパスタ」3品を発売、牡蠣やエビを使った濃厚な味わい\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/712837/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-c05b965a",
-      "title": "【吉野家】冬の新作「牛スンドゥブチゲ鍋膳」発売、牛肉とあさりのダブルだしを使用\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/712813/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-11-24",
-      "tags": [
-        "吉野家"
-      ]
-    },
-    {
-      "id": "ssnp-5159925c",
-      "title": "有楽製菓「ブラックサンダー福袋2027」2種類を発売　限定ぬいぐるみキーホルダー入り1万500円など\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/snack/712806/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "菓子",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-5afc83bf",
-      "title": "魚べい・元気寿司、冬のフェア開催　本鮪大とろ1貫308円、蝦夷あわびや寒さわらも\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/712781/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-989f5f9d",
-      "title": "ビッグボーイ「冬の福袋2027」4500円で食事券4000円分付き　トートバッグやブランケットなどグッズ入り\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/712763/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-2094f96f",
-      "title": "焼きたてのかるび「肉増量無料キャンペーン」開催　カルビ丼など7品が1.5倍に\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/712743/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ssnp-d93edd7a",
-      "title": "ネスレ日本、「ハシレ ネスレ」で企業活動の発信強化　新シリーズ「大人の健康計画」で健康習慣も提案\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/pr/712352/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "pr",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "diamond-c4e31bab",
-      "title": "鮮魚専門店「魚耕」を初導入！都市型店舗の新モデル・ベイシア幕張店の売場づくり",
-      "url": "https://diamond-rm.net/store/newstorereport/564672/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-11-24",
-      "tags": [
-        "ベイシア",
-        "専門店",
-        "鮮魚"
-      ]
-    },
-    {
-      "id": "diamond-03926f93",
-      "title": "ノンカフェイン・デカフェ市場、健康・睡眠への関心が需要を後押し コーヒー系が市場を牽引",
-      "url": "https://diamond-rm.net/sales-promotion/item-trend/562785/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ryutsuu-89ff1df9",
-      "title": "明治安田新宿ビル／エリア初出店の飲食店充実、周辺のワーカー・インバウンドに照準",
-      "url": "https://www.ryutsuu.biz/report/s112473.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "report",
-      "date": "2026-11-24",
-      "tags": [
-        "注目",
-        "インバウンド",
-        "出店"
-      ]
-    },
-    {
-      "id": "ryutsuu-ba8b7bd7",
-      "title": "くら寿司／すし22品値上げ、サイドメニュー・ドリンク34品を値下げ",
-      "url": "https://www.ryutsuu.biz/commodity/s112412.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "商品",
-      "date": "2026-11-24",
-      "tags": [
-        "値上げ",
-        "値下げ"
-      ]
-    },
-    {
-      "id": "ryutsuu-9f779c57",
-      "title": "あべのハルカス近鉄本店／タワー館・洋菓子売場にバターチーズ菓子専門店オープン",
-      "url": "https://www.ryutsuu.biz/store/s112449.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-11-24",
-      "tags": [
-        "オープン",
-        "専門店",
-        "菓子"
-      ]
-    },
-    {
-      "id": "ryutsuu-609f1252",
-      "title": "ゼビオ／福島県伊達市に大型総合スポーツ専門店「イオンモール伊達店」オープン",
-      "url": "https://www.ryutsuu.biz/store/s112444.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-11-24",
-      "tags": [
-        "オープン",
-        "イオン",
-        "モール",
-        "専門店"
-      ]
-    },
-    {
-      "id": "ryutsuu-73092cf5",
-      "title": "平和堂／体験型コスメショップ「ビューティーロードプラス」京都府宇治市にオープン",
-      "url": "https://www.ryutsuu.biz/store/s112447.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-11-24",
-      "tags": [
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-92f89680",
-      "title": "ドンキ、アピタなど／PeopleXのAI面接・AIロープレ導入",
-      "url": "https://www.ryutsuu.biz/it/s112411.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "IT",
-      "date": "2026-11-24",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "ryutsuu-aa0c797b",
-      "title": "関西フードマーケット／大阪府「阪急オアシスマルシェ箕面店」リニューアルオープン",
-      "url": "https://www.ryutsuu.biz/store/s112441.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-11-24",
-      "tags": [
-        "リニューアル",
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-844d48a8",
-      "title": "ミスターマックス／熊本市東区の「MrMax熊本インター店」リニューアルオープン",
-      "url": "https://www.ryutsuu.biz/store/s112445.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-11-24",
-      "tags": [
-        "リニューアル",
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-adca8a0f",
-      "title": "やよい軒／滋賀県長浜市に「長浜店」オープン、焼き生麩パフェなど限定デザートも",
-      "url": "https://www.ryutsuu.biz/store/s112448.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-11-24",
-      "tags": [
-        "オープン"
-      ]
-    },
-    {
-      "id": "diamond-0ae7f5ce",
-      "title": "モスバーガーが和食チェーン買収で「バーガーから脱却」へ！中村社長が語るM&A戦略",
-      "url": "https://diamond-rm.net/management/562724/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-11-24",
-      "tags": [
-        "モスバーガー",
-        "M&A",
-        "買収",
-        "社長"
-      ]
-    },
-    {
-      "id": "diamond-d5c5d98e",
-      "title": "第２２８回　帰朝レポートに記したこと",
-      "url": "https://diamond-rm.net/life-career/546372/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "id": "ryutsuu-6f194d44",
-      "title": "PPIH／宣伝担当のAI社員「近藤あい」正式デビュー、顧客との接点拡大も",
-      "url": "https://www.ryutsuu.biz/promotion/s112471.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "販促",
-      "date": "2026-11-24",
-      "tags": [
-        "PPIH",
-        "AI"
-      ]
-    },
-    {
-      "id": "ryutsuu-2204bec9",
-      "title": "サミット／10月の売上高320億円、既存店は2.6％増",
-      "url": "https://www.ryutsuu.biz/sales/s112472.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "売上",
-      "date": "2026-11-24",
-      "tags": [
-        "サミット",
-        "売上高"
       ]
     }
   ]
