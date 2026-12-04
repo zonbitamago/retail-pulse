@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-04T09:27:45.089Z",
+  "lastUpdated": "2026-12-04T20:12:15.512Z",
   "items": [
+    {
+      "id": "ryutsuu-aa3b6a63",
+      "title": "ブックオフ／台湾1号店「BOOKOFF動漫 台北西門店」12月5日オープン、5年で30店舗目指す",
+      "url": "https://www.ryutsuu.biz/abroad/s120481.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "abroad",
+      "date": "2026-12-05",
+      "tags": [
+        "オープン"
+      ]
+    },
+    {
+      "id": "diamond-75ca1d86",
+      "title": "スーパーの冷蔵設備にも被害！「ブラック・オクトーバー」とは？",
+      "url": "https://diamond-rm.net/technology/security/564601/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "テクノロジー",
+      "date": "2026-12-05",
+      "tags": [
+        "スーパー"
+      ]
+    },
     {
       "id": "ryutsuu-4ff1492b",
       "title": "そごう・西武／「そごう横浜店」28年春に全館改装オープン、店名は「横浜本店」に",
@@ -128,6 +152,19 @@
       ]
     },
     {
+      "id": "diamond-60c4d9b7",
+      "title": "ヤオコーが都市型小型店に再挑戦！9年ぶりの大型改装で「八百幸成城店」はどう変わった？",
+      "url": "https://diamond-rm.net/store/566237/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-04",
+      "tags": [
+        "ヤオコー",
+        "改装"
+      ]
+    },
+    {
       "id": "diamond-5aefd3de",
       "title": "わずか3坪で年商8000万円をねらう！オークワの総菜専門店「アンドデリカ」4号店の勝算",
       "url": "https://diamond-rm.net/store/newstorereport/566098/",
@@ -219,6 +256,16 @@
       ]
     },
     {
+      "id": "ssnp-596825fd",
+      "title": "「午後の紅茶」40周年、仏ダマンフレールと協業　4種の果実が香るミルクティー発売　キリンビバレッジ\n\t\t\t\t\t\t\t\t\t\t\t\tキリンビバレッジは12月15日、フランスの紅茶ブランド「ダマンフレール」と協業した「キリン 午後の紅茶 The 4 FRUITS MILK TEA」を発売する。「午後の紅茶」ブランドの40周年に合わせ、紅茶の香りに着目し...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/beverage/714912/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "飲料",
+      "date": "2026-12-04",
+      "tags": []
+    },
+    {
       "id": "ssnp-cbcbfac1",
       "title": "【大阪王将】カニと海老を贅沢に盛り付けた『カニと海老の超絶欲張りオム炒飯』発売\n\t\t\t\t\t\t\t\t\t\t\t\t大阪王将は12月15日、カニと海老を盛り付けた『カニと海老の超絶欲張りオム炒飯』を期間限定で発売する。 同商品は、小松菜入りの炒飯を半熟玉子で包み、カニと海老をトッピングしたオム炒飯。炒飯にはオイスターソースで旨みを加え...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/foodservice/714919/",
@@ -230,7 +277,7 @@
     },
     {
       "id": "ssnp-5099e2a3",
-      "title": "伊藤ハム米久HD、都内でローストビーフのポップアップイベント\n\t\t\t\t\t\t\t\t\t\t\t\t伊藤ハム米久ホールディングスは2日、東京都港区のカフェピアッザでローストビーフのポップアップイベントを実施した。きょう(4日)までの3日間の期間限定で、伊藤ハムギフト商品の国産黒毛和牛のローストビーフ丼や国際ソムリエ協会...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "伊藤ハム米久HD、都内でローストビーフのポップアップイベント\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/meat/714905/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -572,20 +619,6 @@
       ]
     },
     {
-      "id": "diamond-2266a74e",
-      "title": "30年越しの開業！「イオンモール伊達」に見る物販から体験へと進化するモール戦略",
-      "url": "https://diamond-rm.net/store/565874/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-03",
-      "tags": [
-        "イオン",
-        "モール",
-        "開業"
-      ]
-    },
-    {
       "id": "diamond-78ccf009",
       "title": "【大店立地法速報】ベイシアが約4年ぶりに茨城県に大型店を出店！ 道の駅の併設構想も",
       "url": "https://diamond-rm.net/store/566021/",
@@ -597,16 +630,6 @@
         "ベイシア",
         "出店"
       ]
-    },
-    {
-      "id": "diamond-8436fa9b",
-      "title": "第２３５回　渥美俊一、読売新聞社を去る",
-      "url": "https://diamond-rm.net/life-career/546379/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-03",
-      "tags": []
     },
     {
       "id": "diamond-5281eadb",
@@ -789,6 +812,30 @@
       "tags": [
         "アプリ"
       ]
+    },
+    {
+      "id": "diamond-2266a74e",
+      "title": "30年越しの開業！「イオンモール伊達」に見る物販から体験へと進化するモール戦略",
+      "url": "https://diamond-rm.net/store/565874/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-03",
+      "tags": [
+        "イオン",
+        "モール",
+        "開業"
+      ]
+    },
+    {
+      "id": "diamond-8436fa9b",
+      "title": "第２３５回　渥美俊一、読売新聞社を去る",
+      "url": "https://diamond-rm.net/life-career/546379/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-03",
+      "tags": []
     },
     {
       "id": "ryutsuu-1b896e06",
@@ -3391,57 +3438,6 @@
       "category": "店舗",
       "date": "2026-11-26",
       "tags": [
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-45870118",
-      "title": "日本百貨店協会／10月の売上高6.0％増で10カ月連続プラス、東京地区は11.6％増",
-      "url": "https://www.ryutsuu.biz/sales/s112641.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "売上",
-      "date": "2026-11-26",
-      "tags": [
-        "百貨店",
-        "売上高"
-      ]
-    },
-    {
-      "id": "ryutsuu-821f6850",
-      "title": "ビートレンド／「脱・紙とプラのリアルカード！会員証アプリ化の進め方と成功事例」セミナー11月26日開催",
-      "url": "https://www.ryutsuu.biz/seminar/s111278.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "seminar",
-      "date": "2026-11-26",
-      "tags": [
-        "PR",
-        "アプリ"
-      ]
-    },
-    {
-      "id": "ryutsuu-aee50cb7",
-      "title": "日本百貨店協会／10月の外国人売上22％増、客数8％増・購買単価13％増",
-      "url": "https://www.ryutsuu.biz/sales/s112642.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "売上",
-      "date": "2026-11-26",
-      "tags": [
-        "百貨店"
-      ]
-    },
-    {
-      "id": "ryutsuu-033cdd79",
-      "title": "JR九州リテール／大分県宇佐市に「ファミリーマート宇佐森山店」11月26日オープン",
-      "url": "https://www.ryutsuu.biz/store/s112521.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-11-26",
-      "tags": [
-        "ファミリーマート",
         "オープン"
       ]
     }
