@@ -1,6 +1,88 @@
 {
-  "lastUpdated": "2026-12-11T13:10:28.894Z",
+  "lastUpdated": "2026-12-12T09:02:26.241Z",
   "items": [
+    {
+      "id": "diamond-270aac25",
+      "title": "全新潟県民に食べてほしい！原信の「とちお油揚げ」がうますぎる件",
+      "url": "https://diamond-rm.net/life-career/566917/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-12",
+      "tags": []
+    },
+    {
+      "id": "diamond-e46d8a39",
+      "title": "日本人と外国人でこんなに違う！ドンキの売れ筋コスメランキング",
+      "url": "https://diamond-rm.net/market/visitjapan/566519/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "市場動向",
+      "date": "2026-12-12",
+      "tags": []
+    },
+    {
+      "id": "diamond-3285f24b",
+      "title": "コーナン、新ポイントサービスを2027年から開始【週刊ドラッグ＆ホームセンターニュース】",
+      "url": "https://diamond-rm.net/technology/566906/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "テクノロジー",
+      "date": "2026-12-12",
+      "tags": [
+        "ホームセンター",
+        "コーナン",
+        "ドラッグ"
+      ]
+    },
+    {
+      "id": "diamond-76d67797",
+      "title": "ローソン、茨城・新潟の27店舗でモバイルオーダー実証実験【週刊リテールテック】",
+      "url": "https://diamond-rm.net/technology/dx/566896/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "テクノロジー",
+      "date": "2026-12-12",
+      "tags": [
+        "ローソン"
+      ]
+    },
+    {
+      "id": "diamond-1b3b6bf4",
+      "title": "流通秀書　第59回『スーパーマーケット経営』〈上・下〉　A.ブランド/著　倉本・渥美/訳",
+      "url": "https://diamond-rm.net/life-career/560373/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-12",
+      "tags": [
+        "スーパー"
+      ]
+    },
+    {
+      "id": "ssnp-f22e96a0",
+      "title": "1981年10月:ロッテ「雪見だいふく」誕生　後発メーカーの技術革新と「こたつでアイス」が変えた日本の冬【食品産業あの日あの時】\n\t\t\t\t\t\t\t\t\t\t\t\t寺尾聰さんの『ルビーの指環』が大ヒットし、黒柳徹子さんの『窓ぎわのトットちゃん』がベストセラーとなった1981年(昭和56年)。この年の秋に、現在まで愛され続ける定番アイスが誕生した。ロッテが発売した新商品「雪見だいふく...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/714944/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2026-12-12",
+      "tags": [
+        "食品"
+      ]
+    },
+    {
+      "id": "ssnp-0eba6f5c",
+      "title": "銀座コージーコーナーがディズニーデザインのお正月限定焼菓子ギフトを発売\n\t\t\t\t\t\t\t\t\t\t\t\t銀座コージーコーナーは、2026年12月26日から全国の店舗(福井県･京都府･鳥取県を除く)で、ディズニーデザインの年末年始限定スイーツギフト「ディズニー 新春スイーツバッグ(14個入)」を販売する。販売期間は2027年...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/715889/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2026-12-12",
+      "tags": [
+        "菓子"
+      ]
+    },
     {
       "id": "ryutsuu-b51050de",
       "title": "西鉄ストア／福岡市早良区「レガネット有田」リニューアルオープン",
@@ -143,29 +225,6 @@
       ]
     },
     {
-      "id": "diamond-803b42b3",
-      "title": "馬刺しからトイレまで！”熊本愛”あふれるミスターマックス益城店を徹底解剖",
-      "url": "https://diamond-rm.net/store/566833/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-11",
-      "tags": []
-    },
-    {
-      "id": "diamond-f25d60c0",
-      "title": "しまむら1社にも勝てない量販店衣料品　凋落を止める抜本再生策とは？",
-      "url": "https://diamond-rm.net/management/566725/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-11",
-      "tags": [
-        "しまむら",
-        "衣料品"
-      ]
-    },
-    {
       "id": "diamond-3ac5e04c",
       "title": "第２４１回　優勝劣敗、極まる",
       "url": "https://diamond-rm.net/life-career/546385/",
@@ -201,6 +260,29 @@
       ]
     },
     {
+      "id": "diamond-803b42b3",
+      "title": "馬刺しからトイレまで！”熊本愛”あふれるミスターマックス益城店を徹底解剖",
+      "url": "https://diamond-rm.net/store/566833/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-11",
+      "tags": []
+    },
+    {
+      "id": "diamond-f25d60c0",
+      "title": "しまむら1社にも勝てない量販店衣料品　凋落を止める抜本再生策とは？",
+      "url": "https://diamond-rm.net/management/566725/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-11",
+      "tags": [
+        "しまむら",
+        "衣料品"
+      ]
+    },
+    {
       "id": "diamond-b534dd24",
       "title": "現地レポート　大創産業がマレーシアで稼働した「グローバルDC」の全貌",
       "url": "https://diamond-rm.net/management/supply-chain/565963/",
@@ -212,7 +294,7 @@
     },
     {
       "id": "ssnp-4c4157ae",
-      "title": "日東紅茶「2027新春福箱」一般予約開始、5000円・1万円・1万5000円の３コースを展開\n\t\t\t\t\t\t\t\t\t\t\t\t三井農林は、日東紅茶の公式オンラインショップ限定商品「2027新春福箱」の一般予約販売を12月14日から開始する。ラインアップは、5000円コース、1万円コース、1万5000円特別コースの3種類。会員限定の先行予約分は好...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "日東紅茶「2027新春福箱」一般予約開始、5000円・1万円・1万5000円の３コースを展開\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/beverage/715946/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -222,7 +304,7 @@
     },
     {
       "id": "ssnp-20ab1381",
-      "title": "【ミニストップ】クリスマス向けチキンセットを12月16日まで予約受付、17日からは単品20円引きセールも\n\t\t\t\t\t\t\t\t\t\t\t\tミニストップは、クリスマスシーズンに向けたチキンセットの店頭予約を2026年12月16日まで受け付けている。受取期間は12月22日～12月25日。 また、2026年12月17日から12月25日までは、対象チキン4品を本体...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "【ミニストップ】クリスマス向けチキンセットを12月16日まで予約受付、17日からは単品20円引きセールも\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/distribution/715938/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -446,16 +528,15 @@
       ]
     },
     {
-      "id": "diamond-bf51f918",
-      "title": "20年の空白を経て「物流部」を復活！サミットが挑む、「運べなくなる時代」の物流改革",
-      "url": "https://diamond-rm.net/management/supply-chain/565961/",
+      "id": "diamond-08963ab4",
+      "title": "＃15 元バイヤー・カバヤ食品竹見氏が明かす！小売とメーカーの商談がかみ合わない理由",
+      "url": "https://diamond-rm.net/sales-promotion/buyer/566401/",
       "source": "diamond-chain",
       "sourceName": "DCS",
-      "category": "経営戦略",
+      "category": "sales-promotion",
       "date": "2026-12-10",
       "tags": [
-        "サミット",
-        "物流"
+        "食品"
       ]
     },
     {
@@ -469,41 +550,6 @@
       "tags": [
         "コスモス薬品",
         "出店"
-      ]
-    },
-    {
-      "id": "diamond-1312e8b4",
-      "title": "「BAKUNE」のTENTIALが渋谷に過去最大規模の店舗！睡眠から24時間の健康提案へ",
-      "url": "https://diamond-rm.net/sales-promotion/566731/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-10",
-      "tags": []
-    },
-    {
-      "id": "diamond-2468efde",
-      "title": "第２４０回　ことぶき食品、決戦の６店目を出店",
-      "url": "https://diamond-rm.net/life-career/546384/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-10",
-      "tags": [
-        "食品",
-        "出店"
-      ]
-    },
-    {
-      "id": "diamond-08963ab4",
-      "title": "＃15 元バイヤー・カバヤ食品竹見氏が明かす！小売とメーカーの商談がかみ合わない理由",
-      "url": "https://diamond-rm.net/sales-promotion/buyer/566401/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-10",
-      "tags": [
-        "食品"
       ]
     },
     {
@@ -532,6 +578,19 @@
       ]
     },
     {
+      "id": "diamond-bf51f918",
+      "title": "20年の空白を経て「物流部」を復活！サミットが挑む、「運べなくなる時代」の物流改革",
+      "url": "https://diamond-rm.net/management/supply-chain/565961/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-10",
+      "tags": [
+        "サミット",
+        "物流"
+      ]
+    },
+    {
       "id": "diamond-76ae982a",
       "title": "ニシムタの大型店出店が相次ぐ！鹿児島市に7500㎡超のスーパーセンター【大店立地法速報】",
       "url": "https://diamond-rm.net/store/566657/",
@@ -543,6 +602,16 @@
         "スーパー",
         "出店"
       ]
+    },
+    {
+      "id": "diamond-1312e8b4",
+      "title": "「BAKUNE」のTENTIALが渋谷に過去最大規模の店舗！睡眠から24時間の健康提案へ",
+      "url": "https://diamond-rm.net/sales-promotion/566731/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-10",
+      "tags": []
     },
     {
       "id": "ssnp-06eeafaa",
@@ -735,6 +804,19 @@
       "category": "foodservice",
       "date": "2026-12-10",
       "tags": []
+    },
+    {
+      "id": "diamond-2468efde",
+      "title": "第２４０回　ことぶき食品、決戦の６店目を出店",
+      "url": "https://diamond-rm.net/life-career/546384/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-10",
+      "tags": [
+        "食品",
+        "出店"
+      ]
     },
     {
       "id": "ryutsuu-c641f8dc",
@@ -3397,94 +3479,6 @@
       "date": "2026-12-02",
       "tags": [
         "しまむら"
-      ]
-    },
-    {
-      "id": "diamond-3defeef0",
-      "title": "デリッシュキッチンがスーパーを席巻！1万台強のデジタルサイネージで稼ぐリテールメディア戦略",
-      "url": "https://diamond-rm.net/management/563925/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-02",
-      "tags": [
-        "リテールメディア",
-        "スーパー",
-        "デジタル"
-      ]
-    },
-    {
-      "id": "diamond-d179d5a7",
-      "title": "小売業が持つ「データ」で事業ポートフォリオを強化する手法",
-      "url": "https://diamond-rm.net/management/businessplan/564594/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-02",
-      "tags": []
-    },
-    {
-      "id": "ryutsuu-e67e4c4e",
-      "title": "京王聖蹟桜ヶ丘SC／B館に新たな食品・ギフトゾーン27年1月新設、ゴンチャなど出店",
-      "url": "https://www.ryutsuu.biz/store/s120278.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-02",
-      "tags": [
-        "SC",
-        "食品",
-        "出店"
-      ]
-    },
-    {
-      "id": "ryutsuu-6236757f",
-      "title": "東京都立川市／「GREEN SPRINGS」にムレスナティーなど2店舗27年春オープン",
-      "url": "https://www.ryutsuu.biz/store/s120274.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-02",
-      "tags": [
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-f322a9c2",
-      "title": "ミサワホーム／大阪府門真市のタワマン下層部に「アスマチ古川橋」27年春オープン",
-      "url": "https://www.ryutsuu.biz/store/s120271.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-02",
-      "tags": [
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-8a67cb6b",
-      "title": "ユニクロ／11月の既存店売上高5.3％増、感謝祭・秋冬物が好調",
-      "url": "https://www.ryutsuu.biz/sales/s120212.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "売上",
-      "date": "2026-12-02",
-      "tags": [
-        "ユニクロ",
-        "売上高"
-      ]
-    },
-    {
-      "id": "ryutsuu-998d91b1",
-      "title": "メルカリ／新AIサービスを先行利用できる「メルカリゼロ」公開",
-      "url": "https://www.ryutsuu.biz/it/s120279.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "IT",
-      "date": "2026-12-02",
-      "tags": [
-        "メルカリ",
-        "AI"
       ]
     }
   ]
