@@ -1,6 +1,63 @@
 {
-  "lastUpdated": "2026-12-13T03:42:38.916Z",
+  "lastUpdated": "2026-12-13T20:44:34.476Z",
   "items": [
+    {
+      "id": "diamond-8d5ba5ae",
+      "title": "東急ストアが生鮮総菜を初導入！戦略的改装店「菊名店」の鮮魚・総菜売場を徹底レポート",
+      "url": "https://diamond-rm.net/store/newstorereport/566955/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-14",
+      "tags": [
+        "生鮮",
+        "鮮魚",
+        "改装"
+      ]
+    },
+    {
+      "id": "diamond-4aee54f9",
+      "title": "食品スーパーのM&Aは新局面へ！ヤオコー、バロー、アークスの明暗を分ける「買収後の経営力」",
+      "url": "https://diamond-rm.net/management/566754/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-14",
+      "tags": [
+        "食品スーパー",
+        "ヤオコー",
+        "スーパー",
+        "M&A",
+        "食品",
+        "買収"
+      ]
+    },
+    {
+      "id": "diamond-22251c9d",
+      "title": "オーケーが50年前に挑んだ“無人スーパー”  中内功も視察した未来の店はなぜ消えたのか",
+      "url": "https://diamond-rm.net/technology/566445/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "テクノロジー",
+      "date": "2026-12-14",
+      "tags": [
+        "オーケー",
+        "スーパー"
+      ]
+    },
+    {
+      "id": "diamond-132b2f3e",
+      "title": "なぜ「ロジ」ではなく「SCM」なのか？小売が今すぐ議論すべき物流の論点",
+      "url": "https://diamond-rm.net/management/supply-chain/565965/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-14",
+      "tags": [
+        "SC",
+        "物流"
+      ]
+    },
     {
       "id": "diamond-bd438da1",
       "title": "チラシなし、日曜定休で年商100億円！バローの懐刀・八百鮮の商売がおもしろい",
@@ -35,6 +92,30 @@
       "tags": []
     },
     {
+      "id": "diamond-1b3b6bf4",
+      "title": "流通秀書　第59回『スーパーマーケット経営』〈上・下〉　A.ブランド/著　倉本・渥美/訳",
+      "url": "https://diamond-rm.net/life-career/560373/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-12",
+      "tags": [
+        "スーパー"
+      ]
+    },
+    {
+      "id": "diamond-76d67797",
+      "title": "ローソン、茨城・新潟の27店舗でモバイルオーダー実証実験【週刊リテールテック】",
+      "url": "https://diamond-rm.net/technology/dx/566896/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "テクノロジー",
+      "date": "2026-12-12",
+      "tags": [
+        "ローソン"
+      ]
+    },
+    {
       "id": "diamond-e46d8a39",
       "title": "日本人と外国人でこんなに違う！ドンキの売れ筋コスメランキング",
       "url": "https://diamond-rm.net/market/visitjapan/566519/",
@@ -56,30 +137,6 @@
         "ホームセンター",
         "コーナン",
         "ドラッグ"
-      ]
-    },
-    {
-      "id": "diamond-76d67797",
-      "title": "ローソン、茨城・新潟の27店舗でモバイルオーダー実証実験【週刊リテールテック】",
-      "url": "https://diamond-rm.net/technology/dx/566896/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "テクノロジー",
-      "date": "2026-12-12",
-      "tags": [
-        "ローソン"
-      ]
-    },
-    {
-      "id": "diamond-1b3b6bf4",
-      "title": "流通秀書　第59回『スーパーマーケット経営』〈上・下〉　A.ブランド/著　倉本・渥美/訳",
-      "url": "https://diamond-rm.net/life-career/560373/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-12",
-      "tags": [
-        "スーパー"
       ]
     },
     {
@@ -270,6 +327,19 @@
       ]
     },
     {
+      "id": "diamond-f25d60c0",
+      "title": "しまむら1社にも勝てない量販店衣料品　凋落を止める抜本再生策とは？",
+      "url": "https://diamond-rm.net/management/566725/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-11",
+      "tags": [
+        "しまむら",
+        "衣料品"
+      ]
+    },
+    {
       "id": "diamond-872f474f",
       "title": "松源、大阪市内2店舗目「マツゲン浪速西店」をオープン【週刊スーパーマーケットニュース】",
       "url": "https://diamond-rm.net/store/566748/",
@@ -291,19 +361,6 @@
       "category": "店舗",
       "date": "2026-12-11",
       "tags": []
-    },
-    {
-      "id": "diamond-f25d60c0",
-      "title": "しまむら1社にも勝てない量販店衣料品　凋落を止める抜本再生策とは？",
-      "url": "https://diamond-rm.net/management/566725/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-11",
-      "tags": [
-        "しまむら",
-        "衣料品"
-      ]
     },
     {
       "id": "diamond-b534dd24",
@@ -576,31 +633,6 @@
       ]
     },
     {
-      "id": "diamond-a1d30add",
-      "title": "ショッピングセンターの「クーポン配布」はなぜムダに終わるのか？",
-      "url": "https://diamond-rm.net/management/566366/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-10",
-      "tags": [
-        "ショッピングセンター"
-      ]
-    },
-    {
-      "id": "diamond-bf51f918",
-      "title": "20年の空白を経て「物流部」を復活！サミットが挑む、「運べなくなる時代」の物流改革",
-      "url": "https://diamond-rm.net/management/supply-chain/565961/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-10",
-      "tags": [
-        "サミット",
-        "物流"
-      ]
-    },
-    {
       "id": "diamond-b8a9d0aa",
       "title": "サミットがオオゼキ跡地に出店！わずか200坪で年商19億円をめざす「祖師ヶ谷大蔵駅北口店」",
       "url": "https://diamond-rm.net/store/newstorereport/566805/",
@@ -827,6 +859,31 @@
       "category": "foodservice",
       "date": "2026-12-10",
       "tags": []
+    },
+    {
+      "id": "diamond-a1d30add",
+      "title": "ショッピングセンターの「クーポン配布」はなぜムダに終わるのか？",
+      "url": "https://diamond-rm.net/management/566366/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-10",
+      "tags": [
+        "ショッピングセンター"
+      ]
+    },
+    {
+      "id": "diamond-bf51f918",
+      "title": "20年の空白を経て「物流部」を復活！サミットが挑む、「運べなくなる時代」の物流改革",
+      "url": "https://diamond-rm.net/management/supply-chain/565961/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-10",
+      "tags": [
+        "サミット",
+        "物流"
+      ]
     },
     {
       "id": "diamond-2468efde",
@@ -1513,18 +1570,6 @@
       ]
     },
     {
-      "id": "diamond-5b2aa483",
-      "title": "常磐もの、福島牛、白桃ピザ！「イオンスタイル伊達」が挑む地域密着の店づくり",
-      "url": "https://diamond-rm.net/store/566276/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-08",
-      "tags": [
-        "イオン"
-      ]
-    },
-    {
       "id": "diamond-7b2aed63",
       "title": "物流センターをなくして4.5億円削減！元ハンズCIOが断行した物流改革",
       "url": "https://diamond-rm.net/technology/dx/565637/",
@@ -1694,6 +1739,18 @@
       "date": "2026-12-08",
       "tags": [
         "菓子"
+      ]
+    },
+    {
+      "id": "diamond-5b2aa483",
+      "title": "常磐もの、福島牛、白桃ピザ！「イオンスタイル伊達」が挑む地域密着の店づくり",
+      "url": "https://diamond-rm.net/store/566276/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-08",
+      "tags": [
+        "イオン"
       ]
     },
     {
@@ -3433,50 +3490,6 @@
       "category": "foodservice",
       "date": "2026-12-02",
       "tags": []
-    },
-    {
-      "id": "ssnp-96e9edb7",
-      "title": "青木フルーツ「2027年福袋」各ブランドで予約開始　ジュース10杯分やタルトチケット5枚、フルーツ詰め合わせも\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/etc/714298/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "etc",
-      "date": "2026-12-02",
-      "tags": []
-    },
-    {
-      "id": "ssnp-312d5e90",
-      "title": "コカ・コーラはなぜ水源を守るのか　「沖縄の水がめ」で赤土流出対策も支援\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/beverage/714285/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "飲料",
-      "date": "2026-12-02",
-      "tags": []
-    },
-    {
-      "id": "ssnp-55496b3d",
-      "title": "病気の子どもに付き添う家族を「食」で支援　ロナルド・マクドナルド・ハウス\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/713686/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-02",
-      "tags": [
-        "マクドナルド"
-      ]
-    },
-    {
-      "id": "ryutsuu-3e325154",
-      "title": "ノジマ／日立の家電事業を買収、新会社「カデノヴァ」子会社化",
-      "url": "https://www.ryutsuu.biz/strategy/s120275.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "経営",
-      "date": "2026-12-02",
-      "tags": [
-        "買収"
-      ]
     }
   ]
 }
