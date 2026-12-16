@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T16:35:47.374Z",
+  "lastUpdated": "2026-12-16T23:42:22.540Z",
   "items": [
     {
       "id": "ryutsuu-bb672dad",
@@ -12,6 +12,78 @@
       "tags": [
         "PR",
         "アプリ"
+      ]
+    },
+    {
+      "id": "diamond-3e37304d",
+      "title": "キャンプブーム終焉後もキャプテンスタッグはなぜ強いのか？高波洋介社長が語ったブランド戦略",
+      "url": "https://diamond-rm.net/management/567058/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-17",
+      "tags": [
+        "社長"
+      ]
+    },
+    {
+      "id": "diamond-bd82be9c",
+      "title": "イオンとU.S.M.Hが共同開発した新モデル店舗 「フードスタイル日本橋浜町店」を現地取材",
+      "url": "https://diamond-rm.net/store/newstorereport/567406/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-17",
+      "tags": [
+        "イオン"
+      ]
+    },
+    {
+      "id": "diamond-2c5f3b3b",
+      "title": "薬王堂が埼玉県に2店舗を出店へ！松源は大阪府寝屋川市に新店【大店立地法速報】",
+      "url": "https://diamond-rm.net/store/567356/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-17",
+      "tags": [
+        "出店",
+        "新店"
+      ]
+    },
+    {
+      "id": "diamond-080193a8",
+      "title": "カインズ、ソニテック買収の狙いとは　プロ向け資材供給機能を強化",
+      "url": "https://diamond-rm.net/management/ma/566930/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-17",
+      "tags": [
+        "カインズ",
+        "買収"
+      ]
+    },
+    {
+      "id": "diamond-28ec1c18",
+      "title": "トレードマーケティングのカギ「どうやって勝つか」を決める方法",
+      "url": "https://diamond-rm.net/management/marketing/565940/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-17",
+      "tags": []
+    },
+    {
+      "id": "diamond-aa37b08f",
+      "title": "予想どおり青果の相場は急落へ！　利益確保のカギはあの料理？",
+      "url": "https://diamond-rm.net/sales-promotion/product-strategy/565946/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-17",
+      "tags": [
+        "青果"
       ]
     },
     {
@@ -535,18 +607,6 @@
       ]
     },
     {
-      "id": "diamond-cd499c9e",
-      "title": "あらゆる客層を取り込めるか？新開業「アトレ中野」の異色のテナント構成",
-      "url": "https://diamond-rm.net/store/567084/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-15",
-      "tags": [
-        "開業"
-      ]
-    },
-    {
       "id": "diamond-b3b6ce99",
       "title": "第２４３回　外食業の「王道」",
       "url": "https://diamond-rm.net/life-career/546387/",
@@ -574,16 +634,6 @@
       ]
     },
     {
-      "id": "diamond-74fb006d",
-      "title": "福島発、新ブランド牛「福粕花」と伝統の「あんぽ柿」で売場の活性化を提案",
-      "url": "https://diamond-rm.net/promotion/566123/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "promotion",
-      "date": "2026-12-15",
-      "tags": []
-    },
-    {
       "id": "diamond-d57ac211",
       "title": "【DCS最新号】12月15日号は「小売が物流を変える時代」",
       "url": "https://diamond-rm.net/management/566592/",
@@ -596,26 +646,16 @@
       ]
     },
     {
-      "id": "diamond-4d6cc868",
-      "title": "従来の垂直統合型POSシステムからの脱却 顧客に最適解を提供する水平分業型の薦め",
-      "url": "https://diamond-rm.net/promotion/566423/",
+      "id": "diamond-cd499c9e",
+      "title": "あらゆる客層を取り込めるか？新開業「アトレ中野」の異色のテナント構成",
+      "url": "https://diamond-rm.net/store/567084/",
       "source": "diamond-chain",
       "sourceName": "DCS",
-      "category": "promotion",
+      "category": "店舗",
       "date": "2026-12-15",
       "tags": [
-        "統合"
+        "開業"
       ]
-    },
-    {
-      "id": "diamond-aa59d315",
-      "title": "売れる売場づくりを全店舗へ！ヤマザワのビジネスチャット「LINE WORKS」活用術",
-      "url": "https://diamond-rm.net/promotion/pr/565046/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "promotion",
-      "date": "2026-12-15",
-      "tags": []
     },
     {
       "id": "diamond-659330d7",
@@ -655,6 +695,38 @@
       "tags": [
         "スーパー"
       ]
+    },
+    {
+      "id": "diamond-74fb006d",
+      "title": "福島発、新ブランド牛「福粕花」と伝統の「あんぽ柿」で売場の活性化を提案",
+      "url": "https://diamond-rm.net/promotion/566123/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "promotion",
+      "date": "2026-12-15",
+      "tags": []
+    },
+    {
+      "id": "diamond-4d6cc868",
+      "title": "従来の垂直統合型POSシステムからの脱却 顧客に最適解を提供する水平分業型の薦め",
+      "url": "https://diamond-rm.net/promotion/566423/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "promotion",
+      "date": "2026-12-15",
+      "tags": [
+        "統合"
+      ]
+    },
+    {
+      "id": "diamond-aa59d315",
+      "title": "売れる売場づくりを全店舗へ！ヤマザワのビジネスチャット「LINE WORKS」活用術",
+      "url": "https://diamond-rm.net/promotion/pr/565046/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "promotion",
+      "date": "2026-12-15",
+      "tags": []
     },
     {
       "id": "ssnp-95dfdeca",
@@ -998,6 +1070,16 @@
       ]
     },
     {
+      "id": "diamond-1183d9dd",
+      "title": "話題のロビン・フッドが早くも首都圏3店舗目　「朝霞泉水店」の売場を超速報！",
+      "url": "https://diamond-rm.net/store/newstorereport/567024/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-14",
+      "tags": []
+    },
+    {
       "id": "diamond-a8f055f0",
       "title": "増収・営業増益の神戸物産が新中計発表！ 業務スーパーの小型店で「まいばすけっと」に挑む",
       "url": "https://diamond-rm.net/market/accounting/567076/",
@@ -1010,82 +1092,6 @@
         "スーパー",
         "増収",
         "増益"
-      ]
-    },
-    {
-      "id": "diamond-1183d9dd",
-      "title": "話題のロビン・フッドが早くも首都圏3店舗目　「朝霞泉水店」の売場を超速報！",
-      "url": "https://diamond-rm.net/store/newstorereport/567024/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-14",
-      "tags": []
-    },
-    {
-      "id": "diamond-82968bfa",
-      "title": "物流を「経営戦略」に昇華させるための組織・人材のつくり方",
-      "url": "https://diamond-rm.net/management/supply-chain/565966/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-14",
-      "tags": [
-        "物流"
-      ]
-    },
-    {
-      "id": "diamond-d1db05a4",
-      "title": "コスモス、ゲンキーはドラッグストアなのか？「業態」と「フォーマット」の本質的な違い",
-      "url": "https://diamond-rm.net/management/businessplan/566730/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-14",
-      "tags": [
-        "ドラッグストア",
-        "ゲンキー",
-        "ドラッグ"
-      ]
-    },
-    {
-      "id": "diamond-132b2f3e",
-      "title": "なぜ「ロジ」ではなく「SCM」なのか？小売が今すぐ議論すべき物流の論点",
-      "url": "https://diamond-rm.net/management/supply-chain/565965/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-14",
-      "tags": [
-        "SC",
-        "物流"
-      ]
-    },
-    {
-      "id": "diamond-d4cb0f48",
-      "title": "「食品戦略のモデル店舗」に大改装！　イトーヨーカドー大井町店の食品売場を解説",
-      "url": "https://diamond-rm.net/store/newstorereport/565952/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-14",
-      "tags": [
-        "食品",
-        "改装"
-      ]
-    },
-    {
-      "id": "diamond-8d5ba5ae",
-      "title": "東急ストアが生鮮総菜を初導入！戦略的改装店「菊名店」の鮮魚・総菜売場を徹底レポート",
-      "url": "https://diamond-rm.net/store/newstorereport/566955/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-14",
-      "tags": [
-        "生鮮",
-        "鮮魚",
-        "改装"
       ]
     },
     {
@@ -1338,6 +1344,72 @@
       "date": "2026-12-14",
       "tags": [
         "マクドナルド"
+      ]
+    },
+    {
+      "id": "diamond-82968bfa",
+      "title": "物流を「経営戦略」に昇華させるための組織・人材のつくり方",
+      "url": "https://diamond-rm.net/management/supply-chain/565966/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-14",
+      "tags": [
+        "物流"
+      ]
+    },
+    {
+      "id": "diamond-d1db05a4",
+      "title": "コスモス、ゲンキーはドラッグストアなのか？「業態」と「フォーマット」の本質的な違い",
+      "url": "https://diamond-rm.net/management/businessplan/566730/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-14",
+      "tags": [
+        "ドラッグストア",
+        "ゲンキー",
+        "ドラッグ"
+      ]
+    },
+    {
+      "id": "diamond-132b2f3e",
+      "title": "なぜ「ロジ」ではなく「SCM」なのか？小売が今すぐ議論すべき物流の論点",
+      "url": "https://diamond-rm.net/management/supply-chain/565965/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-14",
+      "tags": [
+        "SC",
+        "物流"
+      ]
+    },
+    {
+      "id": "diamond-d4cb0f48",
+      "title": "「食品戦略のモデル店舗」に大改装！　イトーヨーカドー大井町店の食品売場を解説",
+      "url": "https://diamond-rm.net/store/newstorereport/565952/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-14",
+      "tags": [
+        "食品",
+        "改装"
+      ]
+    },
+    {
+      "id": "diamond-8d5ba5ae",
+      "title": "東急ストアが生鮮総菜を初導入！戦略的改装店「菊名店」の鮮魚・総菜売場を徹底レポート",
+      "url": "https://diamond-rm.net/store/newstorereport/566955/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-14",
+      "tags": [
+        "生鮮",
+        "鮮魚",
+        "改装"
       ]
     },
     {
@@ -1992,16 +2064,6 @@
       ]
     },
     {
-      "id": "diamond-1312e8b4",
-      "title": "「BAKUNE」のTENTIALが渋谷に過去最大規模の店舗！睡眠から24時間の健康提案へ",
-      "url": "https://diamond-rm.net/sales-promotion/566731/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-10",
-      "tags": []
-    },
-    {
       "id": "ssnp-06eeafaa",
       "title": "【7日間限定】ローソン「カフェラテ」などマチカフェ55円引きクーポン配信、年末年始の牛乳消費拡大を応援\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/distribution/715728/",
@@ -2156,6 +2218,16 @@
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "菓子",
+      "date": "2026-12-10",
+      "tags": []
+    },
+    {
+      "id": "diamond-1312e8b4",
+      "title": "「BAKUNE」のTENTIALが渋谷に過去最大規模の店舗！睡眠から24時間の健康提案へ",
+      "url": "https://diamond-rm.net/sales-promotion/566731/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
       "date": "2026-12-10",
       "tags": []
     },
@@ -3408,73 +3480,6 @@
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "foodservice",
-      "date": "2026-12-07",
-      "tags": []
-    },
-    {
-      "id": "ssnp-b259d533",
-      "title": "とんかつ「かつ雅」が「2027福袋」を数量限定で発売、販売金額分のクーポン&グッズをセットに\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/715119/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-07",
-      "tags": []
-    },
-    {
-      "id": "ssnp-2229c5d5",
-      "title": "バーミヤン「年末大感謝 半額クーポン祭り」開催　油淋鶏、海老チリ、青菜炒め、生ビールなど12品が半額\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/715105/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-07",
-      "tags": [
-        "ビール"
-      ]
-    },
-    {
-      "id": "ssnp-8eaa5516",
-      "title": "【ニッポンハムグループ工場探訪】手間と時間を惜しまぬハム作り、伝統のおいしさを守り新たな挑戦【鎌倉ハム富岡商会】\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/meat/715087/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "畜産",
-      "date": "2026-12-07",
-      "tags": []
-    },
-    {
-      "id": "ssnp-cdf02906",
-      "title": "カルディ「ウィンターバッグ」1980円で発売　ダウンジャケット風バッグは2色展開、焼菓子やスープなど食品5種入り\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/distribution/715076/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "流通",
-      "date": "2026-12-07",
-      "tags": [
-        "食品",
-        "菓子"
-      ]
-    },
-    {
-      "id": "ssnp-73aafff4",
-      "title": "出版不況でも存在感強まる「ことりっぷ」 食品コラボ拡大の背景とブランド資産を生かす戦略とは\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/etc/715065/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "etc",
-      "date": "2026-12-07",
-      "tags": [
-        "食品"
-      ]
-    },
-    {
-      "id": "ssnp-0efb7d3a",
-      "title": "平日クリスマスにもうれしいカットケーキやアソートが充実!銀座コージーコーナーのクリスマスケーキ\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/snack/715047/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "菓子",
       "date": "2026-12-07",
       "tags": []
     }
