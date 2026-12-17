@@ -1,6 +1,77 @@
 {
-  "lastUpdated": "2026-12-17T12:13:22.710Z",
+  "lastUpdated": "2026-12-17T21:42:00.296Z",
   "items": [
+    {
+      "id": "ryutsuu-0b80b042",
+      "title": "ヤマダHD／マレーシアに「ベスト電器 ムルデカ118店」12月18日グランドオープン",
+      "url": "https://www.ryutsuu.biz/abroad/s121772.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "abroad",
+      "date": "2026-12-18",
+      "tags": [
+        "オープン"
+      ]
+    },
+    {
+      "id": "diamond-45358148",
+      "title": "丸魚の対面販売に、非食品売場の拡大！イオン九州「ザ・ビッグ宗像店」に見る大変化",
+      "url": "https://diamond-rm.net/store/567503/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-18",
+      "tags": [
+        "イオン",
+        "食品"
+      ]
+    },
+    {
+      "id": "diamond-01251e37",
+      "title": "消費減税は本当に朗報か？社会心理学から読み解く「2年後の落とし穴」",
+      "url": "https://diamond-rm.net/market/567314/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "市場動向",
+      "date": "2026-12-18",
+      "tags": []
+    },
+    {
+      "id": "diamond-1e2604a3",
+      "title": "オーケー、2027年2月に「横須賀店」をオープン【週刊スーパーマーケットニュース】",
+      "url": "https://diamond-rm.net/store/567487/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-18",
+      "tags": [
+        "オーケー",
+        "スーパー",
+        "オープン"
+      ]
+    },
+    {
+      "id": "diamond-14d2f656",
+      "title": "ドアダッシュがインスタカート買収へ　ウォルマートは会員プログラムを一新",
+      "url": "https://diamond-rm.net/management/businessplan/565948/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-18",
+      "tags": [
+        "買収"
+      ]
+    },
+    {
+      "id": "diamond-9cddf23b",
+      "title": "激変時代の小売マーケティング　メーカー側はどんな人材体制を敷くべきか？",
+      "url": "https://diamond-rm.net/management/marketing/565947/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-18",
+      "tags": []
+    },
     {
       "id": "ryutsuu-a3a28abf",
       "title": "平和堂／PB「E-WA!」全面リブランディング、プレミアムライン「Premium」を追加",
@@ -127,31 +198,6 @@
       ]
     },
     {
-      "id": "diamond-bd82be9c",
-      "title": "イオンとU.S.M.Hが共同開発した新モデル店舗 「フードスタイル日本橋浜町店」を現地取材",
-      "url": "https://diamond-rm.net/store/newstorereport/567406/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-17",
-      "tags": [
-        "イオン"
-      ]
-    },
-    {
-      "id": "diamond-2c5f3b3b",
-      "title": "薬王堂が埼玉県に2店舗を出店へ！松源は大阪府寝屋川市に新店【大店立地法速報】",
-      "url": "https://diamond-rm.net/store/567356/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-17",
-      "tags": [
-        "出店",
-        "新店"
-      ]
-    },
-    {
       "id": "diamond-84d46663",
       "title": "第２４５回　イトーヨーカ堂と米デニーズの結びつき",
       "url": "https://diamond-rm.net/life-career/546389/",
@@ -209,6 +255,31 @@
       "category": "経営戦略",
       "date": "2026-12-17",
       "tags": []
+    },
+    {
+      "id": "diamond-bd82be9c",
+      "title": "イオンとU.S.M.Hが共同開発した新モデル店舗 「フードスタイル日本橋浜町店」を現地取材",
+      "url": "https://diamond-rm.net/store/newstorereport/567406/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-17",
+      "tags": [
+        "イオン"
+      ]
+    },
+    {
+      "id": "diamond-2c5f3b3b",
+      "title": "薬王堂が埼玉県に2店舗を出店へ！松源は大阪府寝屋川市に新店【大店立地法速報】",
+      "url": "https://diamond-rm.net/store/567356/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-17",
+      "tags": [
+        "出店",
+        "新店"
+      ]
     },
     {
       "id": "diamond-aa37b08f",
@@ -530,29 +601,6 @@
       "tags": []
     },
     {
-      "id": "diamond-ff16e831",
-      "title": "第２４４回　「まるで魔術に引き寄せられるように――」",
-      "url": "https://diamond-rm.net/life-career/546388/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-16",
-      "tags": []
-    },
-    {
-      "id": "diamond-41262bb8",
-      "title": "カインズ、しゃぶ葉、ダイソー、カルビーに学ぶ、AI時代に勝ち残る企業の共通点",
-      "url": "https://diamond-rm.net/management/businessplan/567219/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-16",
-      "tags": [
-        "カインズ",
-        "AI"
-      ]
-    },
-    {
       "id": "diamond-724302a7",
       "title": "ウエルシア薬局の新旗艦店「ハックドラッグ戸塚店」2つのフォーマットに100円ショップが融合",
       "url": "https://diamond-rm.net/store/storevisit/565942/",
@@ -828,6 +876,29 @@
       "tags": []
     },
     {
+      "id": "diamond-ff16e831",
+      "title": "第２４４回　「まるで魔術に引き寄せられるように――」",
+      "url": "https://diamond-rm.net/life-career/546388/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-16",
+      "tags": []
+    },
+    {
+      "id": "diamond-41262bb8",
+      "title": "カインズ、しゃぶ葉、ダイソー、カルビーに学ぶ、AI時代に勝ち残る企業の共通点",
+      "url": "https://diamond-rm.net/management/businessplan/567219/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-16",
+      "tags": [
+        "カインズ",
+        "AI"
+      ]
+    },
+    {
       "id": "ryutsuu-0624c7de",
       "title": "ニトリ／岩手県「宮古マリンコープDORA店」和歌山県「御坊店」2店舗同時オープン",
       "url": "https://www.ryutsuu.biz/store/s121644.html",
@@ -956,18 +1027,6 @@
         "オーケー",
         "西友",
         "新店"
-      ]
-    },
-    {
-      "id": "diamond-cd499c9e",
-      "title": "あらゆる客層を取り込めるか？新開業「アトレ中野」の異色のテナント構成",
-      "url": "https://diamond-rm.net/store/567084/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-15",
-      "tags": [
-        "開業"
       ]
     },
     {
@@ -1280,6 +1339,18 @@
       "category": "pr",
       "date": "2026-12-15",
       "tags": []
+    },
+    {
+      "id": "diamond-cd499c9e",
+      "title": "あらゆる客層を取り込めるか？新開業「アトレ中野」の異色のテナント構成",
+      "url": "https://diamond-rm.net/store/567084/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-15",
+      "tags": [
+        "開業"
+      ]
     },
     {
       "id": "ryutsuu-e01cc24b",
@@ -3409,75 +3480,6 @@
         "イオン",
         "物流"
       ]
-    },
-    {
-      "id": "ryutsuu-5d7ee20a",
-      "title": "賃上げ2027／UAゼンセン過去最高水準の賃上げ交渉へ、格差是正を強化",
-      "url": "https://www.ryutsuu.biz/strategy/s120812.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "経営",
-      "date": "2026-12-08",
-      "tags": [
-        "注目"
-      ]
-    },
-    {
-      "id": "ryutsuu-d2030eaf",
-      "title": "ベルク、U.S.M.H、スーパーバリュー／店舗用地募集、ベルクは敷地面積最大6.6万m2",
-      "url": "https://www.ryutsuu.biz/strategy/s1208001.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "経営",
-      "date": "2026-12-08",
-      "tags": [
-        "注目",
-        "スーパー",
-        "ベルク"
-      ]
-    },
-    {
-      "id": "ssnp-c0fa85e1",
-      "title": "【ファミリーマート】八天堂の「とろけるくりーむパン ミルクティー」を再発売、濃厚な2層仕立てにリニューアル\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/distribution/715451/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "流通",
-      "date": "2026-12-08",
-      "tags": [
-        "ファミリーマート",
-        "リニューアル"
-      ]
-    },
-    {
-      "id": "ssnp-bce0a9ac",
-      "title": "和食さと「黒毛和牛フェア」「苺デザートフェア」開始　しゃぶしゃぶ御膳や苺パフェなど\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/715415/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-08",
-      "tags": []
-    },
-    {
-      "id": "ssnp-c1b2bb8c",
-      "title": "とんかつ新宿さぼてん創業60周年、新宿の本店で抽選会や特別御膳を販売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/715403/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-08",
-      "tags": []
-    },
-    {
-      "id": "ssnp-d7f563f5",
-      "title": "かっぱ寿司×「キットカット」とのコラボ第2弾、プリンとパフェなど3商品を期間限定販売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/715397/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-08",
-      "tags": []
     }
   ]
 }
