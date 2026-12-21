@@ -1,6 +1,113 @@
 {
-  "lastUpdated": "2026-12-21T13:58:34.388Z",
+  "lastUpdated": "2026-12-21T23:58:04.140Z",
   "items": [
+    {
+      "id": "diamond-6a2d5c80",
+      "title": "改装で客数20％増！大阪のドラッグストア・キリン堂が仕掛ける生鮮強化戦略",
+      "url": "https://diamond-rm.net/management/businessplan/564346/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-22",
+      "tags": [
+        "ドラッグストア",
+        "ドラッグ",
+        "生鮮",
+        "改装"
+      ]
+    },
+    {
+      "id": "diamond-3638ccee",
+      "title": "赤字だったハンズのEC事業をどう黒字化した？ 元CIOが明かす5つの改革",
+      "url": "https://diamond-rm.net/technology/dx/566392/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "テクノロジー",
+      "date": "2026-12-22",
+      "tags": [
+        "EC",
+        "赤字",
+        "黒字"
+      ]
+    },
+    {
+      "id": "diamond-f5f10be9",
+      "title": "ペットボトルは「都市油田」だ！知られざるリサイクルの最前線",
+      "url": "https://diamond-rm.net/sales-promotion/567364/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "id": "diamond-36820256",
+      "title": "2026年実施ディスプレイコンテスト",
+      "url": "https://diamond-rm.net/sales-promotion/pr-strategy/565969/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "id": "diamond-af37aaa8",
+      "title": "ファミマ、27年4月の食品減税に合わせ外食約20社の監修商品を展開【週刊コンビニニュース】",
+      "url": "https://diamond-rm.net/sales-promotion/567832/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-22",
+      "tags": [
+        "コンビニ",
+        "外食",
+        "食品"
+      ]
+    },
+    {
+      "id": "diamond-ad86b9ed",
+      "title": "静鉄ストア森下社長が語る！　「超食物販育成計画」で海外に視野を広げる",
+      "url": "https://diamond-rm.net/management/topinterview/565951/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-22",
+      "tags": [
+        "社長"
+      ]
+    },
+    {
+      "id": "diamond-9721a8c0",
+      "title": "中国で「ロボトラック」の本格運用に現実味　量産体制突入の背景とは",
+      "url": "https://diamond-rm.net/overseas/chinaeastasianews/565950/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "overseas",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "id": "ssnp-fb95244b",
+      "title": "【12月23日発売】ゼッテリア福袋2027は税込3,900円!同額クーポンに限定バッグやポーチも付いてくる\n\t\t\t\t\t\t\t\t\t\t\t\tバーガー･ワンが展開するハンバーガーショップ「ゼッテリア」は、2026年12月23日午前9時から、数量限定で「ゼッテリアHAPPY BAG 2027」(税込3,900円)を発売する。一部店舗を除く269店舗で販売予定。 ...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/716984/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "id": "ssnp-6692d9ec",
+      "title": "マクドナルド「ハッピーセット」マイメロディ＆クロミ第2弾、招き猫フィギュア・おみくじキーホルダーなど全4種\n\t\t\t\t\t\t\t\t\t\t\t\t日本マクドナルドは12月25日から、全国のマクドナルド（一部店舗を除く）で、ハッピーセット「マイメロディ＆クロミ」「おさるのジョージ」の第2弾を販売する。 「マイメロディ＆クロミ」は、新年をテーマにした全4種類のおもちゃ...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/716989/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-22",
+      "tags": [
+        "マクドナルド"
+      ]
+    },
     {
       "id": "ryutsuu-859ed0fc",
       "title": "三菱地所／名古屋市「ゲートフロント久屋大通」完成、アクタス・エアウィーヴ旗艦店オープン",
@@ -159,6 +266,16 @@
       "tags": []
     },
     {
+      "id": "diamond-917a68c5",
+      "title": "第２４７回　「ちまちましたものをつくってもしょうがない」",
+      "url": "https://diamond-rm.net/life-career/546391/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-21",
+      "tags": []
+    },
+    {
       "id": "diamond-53b2158d",
       "title": "ニトリ、ワークマンはなぜ高機能・低価格を実現できるのか？商品開発の「3段階の法則」",
       "url": "https://diamond-rm.net/sales-promotion/567204/",
@@ -185,16 +302,6 @@
       ]
     },
     {
-      "id": "diamond-917a68c5",
-      "title": "第２４７回　「ちまちましたものをつくってもしょうがない」",
-      "url": "https://diamond-rm.net/life-career/546391/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-21",
-      "tags": []
-    },
-    {
       "id": "diamond-a42d44f5",
       "title": "総額約2兆7000億円！ドアダッシュ、インスタカート買収のねらいと成否",
       "url": "https://diamond-rm.net/overseas/american_economy/565949/",
@@ -208,19 +315,17 @@
     },
     {
       "id": "ssnp-ebdac505",
-      "title": "3カ月間何度でも使える15%OFFクーポンを12月22日～25日に配布、テイクアウト利用者全員に【グラッチェガーデンズ】\n\t\t\t\t\t\t\t\t\t\t\t\tすかいらーくレストランツが運営するイタリアンレストラン「グラッチェガーデンズ」は、2026年12月22日から12月25日までのクリスマス期間中、テイクアウト利用者全員を対象に、2027年1月1日から3月31日まで何度でも...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "3カ月間何度でも使える15%OFFクーポンを12月22日～25日に配布、テイクアウト利用者全員に【グラッチェガーデンズ】\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/foodservice/717646/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "foodservice",
       "date": "2026-12-21",
-      "tags": [
-        "すかいらーく"
-      ]
+      "tags": []
     },
     {
       "id": "ssnp-9ba38968",
-      "title": "【ガスト】年末年始に「わいわい乾杯フェス」開催、人気メニューやドリンクのお得なセットクーポンを配信\n\t\t\t\t\t\t\t\t\t\t\t\tガストは12月22日から2027年1月4日まで、「ガストの年末年始 わいわい乾杯フェス」を開催する。人気メニューやおつまみ、ドリンク、デザートなどを組み合わせたセットクーポンを配信する。 キャンペーンでは、から好しから揚...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "【ガスト】年末年始に「わいわい乾杯フェス」開催、人気メニューやドリンクのお得なセットクーポンを配信\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/foodservice/717632/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -469,26 +574,15 @@
       "tags": []
     },
     {
-      "id": "diamond-f964a887",
-      "title": "流通秀書　第60回『日本の流通理論』　片山又一郎/著",
-      "url": "https://diamond-rm.net/life-career/560398/",
+      "id": "diamond-0251b212",
+      "title": "オークワ、パート・アルバイト採用にAI面接を導入【週刊リテールテック】",
+      "url": "https://diamond-rm.net/technology/567543/",
       "source": "diamond-chain",
       "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "id": "diamond-35adce52",
-      "title": "独断と偏見で選ぶスーパーマーケットとホームセンターの「今年の漢字」",
-      "url": "https://diamond-rm.net/life-career/567643/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
+      "category": "テクノロジー",
       "date": "2026-12-19",
       "tags": [
-        "ホームセンター",
-        "スーパー"
+        "AI"
       ]
     },
     {
@@ -500,31 +594,6 @@
       "category": "sales-promotion",
       "date": "2026-12-19",
       "tags": []
-    },
-    {
-      "id": "diamond-d330c026",
-      "title": "ドラッグイレブン、春風ファーマシーを子会社化【週刊ドラッグ＆ホームセンターニュース】",
-      "url": "https://diamond-rm.net/sales-promotion/567560/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-19",
-      "tags": [
-        "ホームセンター",
-        "ドラッグ"
-      ]
-    },
-    {
-      "id": "diamond-0251b212",
-      "title": "オークワ、パート・アルバイト採用にAI面接を導入【週刊リテールテック】",
-      "url": "https://diamond-rm.net/technology/567543/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "テクノロジー",
-      "date": "2026-12-19",
-      "tags": [
-        "AI"
-      ]
     },
     {
       "id": "ssnp-bdc91eae",
@@ -565,6 +634,42 @@
       "category": "foodservice",
       "date": "2026-12-19",
       "tags": []
+    },
+    {
+      "id": "diamond-f964a887",
+      "title": "流通秀書　第60回『日本の流通理論』　片山又一郎/著",
+      "url": "https://diamond-rm.net/life-career/560398/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-19",
+      "tags": []
+    },
+    {
+      "id": "diamond-35adce52",
+      "title": "独断と偏見で選ぶスーパーマーケットとホームセンターの「今年の漢字」",
+      "url": "https://diamond-rm.net/life-career/567643/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-19",
+      "tags": [
+        "ホームセンター",
+        "スーパー"
+      ]
+    },
+    {
+      "id": "diamond-d330c026",
+      "title": "ドラッグイレブン、春風ファーマシーを子会社化【週刊ドラッグ＆ホームセンターニュース】",
+      "url": "https://diamond-rm.net/sales-promotion/567560/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-19",
+      "tags": [
+        "ホームセンター",
+        "ドラッグ"
+      ]
     },
     {
       "id": "ryutsuu-54911776",
@@ -680,21 +785,6 @@
       ]
     },
     {
-      "id": "diamond-49017f21",
-      "title": "2026年のショッピングセンター新潮流！商業施設開発の主役は食品スーパーに！",
-      "url": "https://diamond-rm.net/store/567649/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-18",
-      "tags": [
-        "ショッピングセンター",
-        "食品スーパー",
-        "スーパー",
-        "食品"
-      ]
-    },
-    {
       "id": "diamond-a932e020",
       "title": "サイバー攻撃から1年、アスクルはどう復活するのか？成松岳志社長が語った再成長への道筋",
       "url": "https://diamond-rm.net/management/566322/",
@@ -715,6 +805,21 @@
       "category": "経営戦略",
       "date": "2026-12-18",
       "tags": []
+    },
+    {
+      "id": "diamond-49017f21",
+      "title": "2026年のショッピングセンター新潮流！商業施設開発の主役は食品スーパーに！",
+      "url": "https://diamond-rm.net/store/567649/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-18",
+      "tags": [
+        "ショッピングセンター",
+        "食品スーパー",
+        "スーパー",
+        "食品"
+      ]
     },
     {
       "id": "diamond-45358148",
@@ -763,18 +868,6 @@
       "date": "2026-12-18",
       "tags": [
         "買収"
-      ]
-    },
-    {
-      "id": "diamond-3b775845",
-      "title": "ドライフルーツ市場、栄養訴求と食べ方提案　多箇所展開で成長へ",
-      "url": "https://diamond-rm.net/sales-promotion/display/564617/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-18",
-      "tags": [
-        "ライフ"
       ]
     },
     {
@@ -1029,6 +1122,18 @@
       "tags": []
     },
     {
+      "id": "diamond-3b775845",
+      "title": "ドライフルーツ市場、栄養訴求と食べ方提案　多箇所展開で成長へ",
+      "url": "https://diamond-rm.net/sales-promotion/display/564617/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-18",
+      "tags": [
+        "ライフ"
+      ]
+    },
+    {
       "id": "ryutsuu-df39e272",
       "title": "公取委／価格据え置きで4478社に注意喚起、独禁法の優越的地位乱用の恐れ",
       "url": "https://www.ryutsuu.biz/government/s121847.html",
@@ -1157,19 +1262,6 @@
       ]
     },
     {
-      "id": "diamond-7c166540",
-      "title": "女子高生4人の思いがマクドナルドを動かした！経営幹部に聞く出店戦略の変化",
-      "url": "https://diamond-rm.net/management/567426/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-17",
-      "tags": [
-        "マクドナルド",
-        "出店"
-      ]
-    },
-    {
       "id": "diamond-677efe3c",
       "title": "バイオーダーのタコス専門店も！ベイシアの新フォーマット「ココトク！」2号店を速報",
       "url": "https://diamond-rm.net/store/567441/",
@@ -1192,18 +1284,6 @@
       "date": "2026-12-17",
       "tags": [
         "イオン"
-      ]
-    },
-    {
-      "id": "diamond-aa37b08f",
-      "title": "予想どおり青果の相場は急落へ！　利益確保のカギはあの料理？",
-      "url": "https://diamond-rm.net/sales-promotion/product-strategy/565946/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-17",
-      "tags": [
-        "青果"
       ]
     },
     {
@@ -1380,6 +1460,31 @@
       "date": "2026-12-17",
       "tags": [
         "松屋"
+      ]
+    },
+    {
+      "id": "diamond-7c166540",
+      "title": "女子高生4人の思いがマクドナルドを動かした！経営幹部に聞く出店戦略の変化",
+      "url": "https://diamond-rm.net/management/567426/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-17",
+      "tags": [
+        "マクドナルド",
+        "出店"
+      ]
+    },
+    {
+      "id": "diamond-aa37b08f",
+      "title": "予想どおり青果の相場は急落へ！　利益確保のカギはあの料理？",
+      "url": "https://diamond-rm.net/sales-promotion/product-strategy/565946/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-17",
+      "tags": [
+        "青果"
       ]
     },
     {
@@ -3306,108 +3411,6 @@
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "菓子",
-      "date": "2026-12-11",
-      "tags": []
-    },
-    {
-      "id": "ssnp-1a4816cf",
-      "title": "松のや、頭から尻尾まで味わえる「有頭大海老フライ」復活　ロースかつとの盛合せや海鮮盛合せ定食も\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/715749/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-11",
-      "tags": []
-    },
-    {
-      "id": "ryutsuu-578136d8",
-      "title": "アイスクリーム 売上ランキング／11月は森永乳業「ピノ ぜんぶアーモンド」が1位",
-      "url": "https://www.ryutsuu.biz/pos/s121144.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "pos",
-      "date": "2026-12-11",
-      "tags": []
-    },
-    {
-      "id": "ryutsuu-1f8decc6",
-      "title": "台所用洗剤 売上ランキング／9～11月は花王「キュキュット」が1、2位にランクイン",
-      "url": "https://www.ryutsuu.biz/pos/s121143.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "pos",
-      "date": "2026-12-11",
-      "tags": []
-    },
-    {
-      "id": "diamond-872f474f",
-      "title": "松源、大阪市内2店舗目「マツゲン浪速西店」をオープン【週刊スーパーマーケットニュース】",
-      "url": "https://diamond-rm.net/store/566748/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-11",
-      "tags": [
-        "スーパー",
-        "オープン"
-      ]
-    },
-    {
-      "id": "diamond-803b42b3",
-      "title": "馬刺しからトイレまで！”熊本愛”あふれるミスターマックス益城店を徹底解剖",
-      "url": "https://diamond-rm.net/store/566833/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-11",
-      "tags": []
-    },
-    {
-      "id": "ryutsuu-16e703b7",
-      "title": "アトレ大森／ファッション・生活雑貨フロアを27年4月リニューアルオープン",
-      "url": "https://www.ryutsuu.biz/store/s121175.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-11",
-      "tags": [
-        "リニューアル",
-        "オープン",
-        "雑貨"
-      ]
-    },
-    {
-      "id": "ryutsuu-3e6d9dbd",
-      "title": "トヨタ／商業施設「富士モータースポーツフォレストゲートウェイ」28年春開業へ",
-      "url": "https://www.ryutsuu.biz/store/s121115.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-11",
-      "tags": [
-        "開業"
-      ]
-    },
-    {
-      "id": "ryutsuu-b51050de",
-      "title": "西鉄ストア／福岡市早良区「レガネット有田」リニューアルオープン",
-      "url": "https://www.ryutsuu.biz/store/s121174.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-11",
-      "tags": [
-        "リニューアル",
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-dc03c286",
-      "title": "アイリスオーヤマ／三井不動産の8施設で自律移動型警備ロボ「SQ-2」を本格導入",
-      "url": "https://www.ryutsuu.biz/it/s121177.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "IT",
       "date": "2026-12-11",
       "tags": []
     }
