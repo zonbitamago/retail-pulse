@@ -1,6 +1,70 @@
 {
-  "lastUpdated": "2026-12-23T12:58:26.282Z",
+  "lastUpdated": "2026-12-23T22:29:09.854Z",
   "items": [
+    {
+      "id": "diamond-76e4d991",
+      "title": "イオンvsセブン、インフレ時代を制するのはどちらか？2大小売グループの経営課題",
+      "url": "https://diamond-rm.net/market/567818/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "市場動向",
+      "date": "2026-12-24",
+      "tags": [
+        "イオン"
+      ]
+    },
+    {
+      "id": "diamond-c57ed078",
+      "title": "衣料品市場のデフレで逆風強まる2027年  量販店は「お値打ち」をどう取り戻すか",
+      "url": "https://diamond-rm.net/ec-epayment/ec/567946/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "ec-epayment",
+      "date": "2026-12-24",
+      "tags": [
+        "衣料品"
+      ]
+    },
+    {
+      "id": "diamond-9f892a84",
+      "title": "ドミナントの常識を覆す！ ライフとブルーゾーンが仕掛けるインターリージョナルなM&Aの勝算",
+      "url": "https://diamond-rm.net/management/ma/567956/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-24",
+      "tags": [
+        "ライフ",
+        "M&A"
+      ]
+    },
+    {
+      "id": "diamond-484b9383",
+      "title": "2027年、リテールメディアはどう変わる？　生成AI時代の4つの変化",
+      "url": "https://diamond-rm.net/management/567552/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-24",
+      "tags": [
+        "リテールメディア",
+        "AI"
+      ]
+    },
+    {
+      "id": "diamond-5b6ccad4",
+      "title": "フレスタが山口県に20年ぶりの新店！コーナン傘下HIヒロセは大分市に出店【大店立地法速報】",
+      "url": "https://diamond-rm.net/store/568079/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-24",
+      "tags": [
+        "コーナン",
+        "出店",
+        "新店"
+      ]
+    },
     {
       "id": "ryutsuu-ce49ef1a",
       "title": "トライアル、ライフ、ブルーゾーンHD／首都圏1都3県の店舗用地・物件募集、大型商業開発は敷地3.3万m2以上",
@@ -176,30 +240,6 @@
       ]
     },
     {
-      "id": "diamond-600ff523",
-      "title": "人通りが多くても売れない？セブン・ローソンで2000店舗開発したプロが明かす「立地の極意」",
-      "url": "https://diamond-rm.net/management/567054/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-23",
-      "tags": [
-        "ローソン"
-      ]
-    },
-    {
-      "id": "diamond-3c674f7c",
-      "title": "ホテルと何が違う？ ショッピングセンターが儲かりにくい構造的な理由",
-      "url": "https://diamond-rm.net/management/566374/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-23",
-      "tags": [
-        "ショッピングセンター"
-      ]
-    },
-    {
       "id": "diamond-a6f88bec",
       "title": "第２４９回　武川　淑（たけかわ・よしお）、渥美俊一に師事す",
       "url": "https://diamond-rm.net/life-career/546393/",
@@ -257,6 +297,30 @@
         "スナック",
         "価格改定",
         "菓子"
+      ]
+    },
+    {
+      "id": "diamond-600ff523",
+      "title": "人通りが多くても売れない？セブン・ローソンで2000店舗開発したプロが明かす「立地の極意」",
+      "url": "https://diamond-rm.net/management/567054/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-23",
+      "tags": [
+        "ローソン"
+      ]
+    },
+    {
+      "id": "diamond-3c674f7c",
+      "title": "ホテルと何が違う？ ショッピングセンターが儲かりにくい構造的な理由",
+      "url": "https://diamond-rm.net/management/566374/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-23",
+      "tags": [
+        "ショッピングセンター"
       ]
     },
     {
@@ -572,20 +636,6 @@
       ]
     },
     {
-      "id": "diamond-58af64ef",
-      "title": "コーナンがイオン九州の「ホームワイド」事業を買収へ！九州で勢力拡大",
-      "url": "https://diamond-rm.net/management/567961/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-22",
-      "tags": [
-        "コーナン",
-        "イオン",
-        "買収"
-      ]
-    },
-    {
       "id": "diamond-0863bbe3",
       "title": "第２４８回　渥美俊一の「分身」",
       "url": "https://diamond-rm.net/life-career/546392/",
@@ -618,18 +668,17 @@
       ]
     },
     {
-      "id": "diamond-6a2d5c80",
-      "title": "改装で客数20％増！大阪のドラッグストア・キリン堂が仕掛ける生鮮強化戦略",
-      "url": "https://diamond-rm.net/management/businessplan/564346/",
+      "id": "diamond-58af64ef",
+      "title": "コーナンがイオン九州の「ホームワイド」事業を買収へ！九州で勢力拡大",
+      "url": "https://diamond-rm.net/management/567961/",
       "source": "diamond-chain",
       "sourceName": "DCS",
       "category": "経営戦略",
       "date": "2026-12-22",
       "tags": [
-        "ドラッグストア",
-        "ドラッグ",
-        "生鮮",
-        "改装"
+        "コーナン",
+        "イオン",
+        "買収"
       ]
     },
     {
@@ -675,21 +724,6 @@
       "category": "sales-promotion",
       "date": "2026-12-22",
       "tags": []
-    },
-    {
-      "id": "diamond-af37aaa8",
-      "title": "ローソン、27年4月の食品減税に合わせ外食約20社の監修商品を展開【週刊コンビニニュース】",
-      "url": "https://diamond-rm.net/sales-promotion/567832/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-22",
-      "tags": [
-        "ローソン",
-        "コンビニ",
-        "外食",
-        "食品"
-      ]
     },
     {
       "id": "ssnp-9ac758e4",
@@ -965,6 +999,36 @@
       ]
     },
     {
+      "id": "diamond-6a2d5c80",
+      "title": "改装で客数20％増！大阪のドラッグストア・キリン堂が仕掛ける生鮮強化戦略",
+      "url": "https://diamond-rm.net/management/businessplan/564346/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-22",
+      "tags": [
+        "ドラッグストア",
+        "ドラッグ",
+        "生鮮",
+        "改装"
+      ]
+    },
+    {
+      "id": "diamond-af37aaa8",
+      "title": "ローソン、27年4月の食品減税に合わせ外食約20社の監修商品を展開【週刊コンビニニュース】",
+      "url": "https://diamond-rm.net/sales-promotion/567832/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-22",
+      "tags": [
+        "ローソン",
+        "コンビニ",
+        "外食",
+        "食品"
+      ]
+    },
+    {
       "id": "ryutsuu-39e1ce4c",
       "title": "公取委／クリエイトSDに警告、独禁法の優越的地位の乱用の恐れで",
       "url": "https://www.ryutsuu.biz/government/s122242.html",
@@ -1129,6 +1193,16 @@
       ]
     },
     {
+      "id": "diamond-74f62567",
+      "title": "万代が念願の滋賀初進出！ 最新MDを結集した「栗東小柿店」の売場を現地取材",
+      "url": "https://diamond-rm.net/store/newstorereport/567389/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-21",
+      "tags": []
+    },
+    {
       "id": "diamond-0bff2a56",
       "title": "新たなチャレンジが盛りだくさん！23区初の「トライアル西友」のMDを徹底解説",
       "url": "https://diamond-rm.net/store/newstorereport/565953/",
@@ -1140,16 +1214,6 @@
         "トライアル",
         "西友"
       ]
-    },
-    {
-      "id": "diamond-74f62567",
-      "title": "万代が念願の滋賀初進出！ 最新MDを結集した「栗東小柿店」の売場を現地取材",
-      "url": "https://diamond-rm.net/store/newstorereport/567389/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-21",
-      "tags": []
     },
     {
       "id": "diamond-a42d44f5",
@@ -1807,20 +1871,6 @@
       ]
     },
     {
-      "id": "diamond-1e2604a3",
-      "title": "オーケー、2027年2月に「横須賀店」をオープン【週刊スーパーマーケットニュース】",
-      "url": "https://diamond-rm.net/store/567487/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-18",
-      "tags": [
-        "オーケー",
-        "スーパー",
-        "オープン"
-      ]
-    },
-    {
       "id": "diamond-01251e37",
       "title": "消費減税は本当に朗報か？社会心理学から読み解く「2年後の落とし穴」",
       "url": "https://diamond-rm.net/market/567314/",
@@ -2092,6 +2142,20 @@
       "category": "foodservice",
       "date": "2026-12-18",
       "tags": []
+    },
+    {
+      "id": "diamond-1e2604a3",
+      "title": "オーケー、2027年2月に「横須賀店」をオープン【週刊スーパーマーケットニュース】",
+      "url": "https://diamond-rm.net/store/567487/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2026-12-18",
+      "tags": [
+        "オーケー",
+        "スーパー",
+        "オープン"
+      ]
     },
     {
       "id": "ryutsuu-70546767",
@@ -3372,56 +3436,6 @@
         "ウエルシア",
         "スギ薬局"
       ]
-    },
-    {
-      "id": "ssnp-42d15e78",
-      "title": "【1週間限定】バーガーキング「チーズチキンナゲット16ピース」590円に、通常価格から370円引き\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/716406/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-15",
-      "tags": []
-    },
-    {
-      "id": "ssnp-4eb8034b",
-      "title": "苺を丸ごと二段に重ねた冬の名物「苺のダブルショートケーキ」が今年も登場【タカノフルーツパーラー】\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/snack/716391/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "菓子",
-      "date": "2026-12-15",
-      "tags": []
-    },
-    {
-      "id": "ssnp-223aed7f",
-      "title": "すき家、低温調理の「黒毛和牛 霜降り和牛丼」発売　並盛1280円、醤油ベースの特製だれ\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/716386/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-15",
-      "tags": []
-    },
-    {
-      "id": "ssnp-48abfa60",
-      "title": "から好し、税込450円「親子丼」のご飯大盛り無料に　から揚げ親子丼やもり蕎麦セットも対象\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/716369/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-15",
-      "tags": []
-    },
-    {
-      "id": "ssnp-aea7981a",
-      "title": "【PAPABUBBLE】正月限定コレクションを発売、三が日限定「おみくじキャンディ」や「グミおせち」など\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/snack/716334/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "菓子",
-      "date": "2026-12-15",
-      "tags": []
     }
   ]
 }
