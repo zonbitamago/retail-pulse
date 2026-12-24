@@ -1,6 +1,108 @@
 {
-  "lastUpdated": "2026-12-24T04:31:32.046Z",
+  "lastUpdated": "2026-12-24T13:03:25.956Z",
   "items": [
+    {
+      "id": "ryutsuu-6fbef0e4",
+      "title": "平和堂 決算／3～11月営業利益20.4％減、米特需や値上げの反動で",
+      "url": "https://www.ryutsuu.biz/accounts/s122412.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "accounts",
+      "date": "2026-12-24",
+      "tags": [
+        "営業利益",
+        "値上げ",
+        "決算"
+      ]
+    },
+    {
+      "id": "ryutsuu-d2dc85fd",
+      "title": "しまむら 決算／3～11月は売上高・各利益が過去最高、EC売上高20.7％増",
+      "url": "https://www.ryutsuu.biz/accounts/s122446.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "accounts",
+      "date": "2026-12-24",
+      "tags": [
+        "しまむら",
+        "売上高",
+        "EC",
+        "決算"
+      ]
+    },
+    {
+      "id": "ryutsuu-b9c8b325",
+      "title": "ファミマ／茨城県日立市役所に出店、市内12店舗で高齢者らの買い物支援",
+      "url": "https://www.ryutsuu.biz/store/s122444.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-24",
+      "tags": [
+        "出店"
+      ]
+    },
+    {
+      "id": "ryutsuu-229dd072",
+      "title": "スーパーバリュー／店舗スタッフの商品情報発信を強化、全25店舗で配信ツール導入",
+      "url": "https://www.ryutsuu.biz/it/s122442.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "IT",
+      "date": "2026-12-24",
+      "tags": [
+        "スーパー"
+      ]
+    },
+    {
+      "id": "ryutsuu-bb2f85f6",
+      "title": "ツルハHD／「ツルハグループAIポリシー」を制定",
+      "url": "https://www.ryutsuu.biz/strategy/s122473.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "経営",
+      "date": "2026-12-24",
+      "tags": [
+        "ツルハ",
+        "AI"
+      ]
+    },
+    {
+      "id": "ryutsuu-ca9c6576",
+      "title": "平和堂／中国子会社の全持分を現地企業に譲渡",
+      "url": "https://www.ryutsuu.biz/abroad/s122415.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "abroad",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "id": "ryutsuu-c05470a3",
+      "title": "ロフト／台湾セブンイレブン10店舗に生活雑貨コーナー「ロフトセレクト」オープン",
+      "url": "https://www.ryutsuu.biz/abroad/s122477.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "abroad",
+      "date": "2026-12-24",
+      "tags": [
+        "セブンイレブン",
+        "オープン",
+        "雑貨"
+      ]
+    },
+    {
+      "id": "ryutsuu-2698c6db",
+      "title": "猿田彦珈琲／京都市左京区「平安神宮周辺エリア」に27年春オープン、京都府3店舗目",
+      "url": "https://www.ryutsuu.biz/store/s122475.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-24",
+      "tags": [
+        "オープン"
+      ]
+    },
     {
       "id": "ryutsuu-5ba1dc38",
       "title": "島忠／「エアコン施工講習」の開催エリア拡大、ニトリ豊中三国店で27年1月開始",
@@ -12,6 +114,39 @@
       "tags": [
         "ニトリ"
       ]
+    },
+    {
+      "id": "ryutsuu-9d21a243",
+      "title": "コメ兵HD／宮城県仙台市にFC店舗「BRAND OFF LIFE仙台一番町店」オープン",
+      "url": "https://www.ryutsuu.biz/store/s122474.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-24",
+      "tags": [
+        "オープン",
+        "FC"
+      ]
+    },
+    {
+      "id": "ryutsuu-cf72b286",
+      "title": "日本チェーンストア協会／11月既存店0.1％減",
+      "url": "https://www.ryutsuu.biz/sales/s122411.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "売上",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "id": "ryutsuu-d0ddd84d",
+      "title": "乳液 売上ランキング／9～11月1位はロート製薬「肌ラボ白潤プレミアム 薬用浸透美白乳液 つめかえ」",
+      "url": "https://www.ryutsuu.biz/pos/s122478.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "pos",
+      "date": "2026-12-24",
+      "tags": []
     },
     {
       "id": "diamond-76e4d991",
@@ -51,6 +186,38 @@
       ]
     },
     {
+      "id": "diamond-258f368a",
+      "title": "業態別　主要店舗月次実績＝2026年11月度",
+      "url": "https://diamond-rm.net/retaildata/568250/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "retaildata",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "id": "diamond-b0153a1f",
+      "title": "【特別レポート】タワーレコード・東武百貨店・くら寿司も採用！店舗サイネージ活用術",
+      "url": "https://diamond-rm.net/promotion/567171/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "promotion",
+      "date": "2026-12-24",
+      "tags": [
+        "百貨店"
+      ]
+    },
+    {
+      "id": "diamond-4b9a45d3",
+      "title": "第２５０回　別格の先生",
+      "url": "https://diamond-rm.net/life-career/546394/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
       "id": "diamond-484b9383",
       "title": "2027年、リテールメディアはどう変わる？　生成AI時代の4つの変化",
       "url": "https://diamond-rm.net/management/567552/",
@@ -78,8 +245,84 @@
       ]
     },
     {
+      "id": "ssnp-3a75e263",
+      "title": "【グルメ杵屋レストラン】年越しそばを予約販売、「そじ坊」などの専門店の味を自宅で\n\t\t\t\t\t\t\t\t\t\t\t\tグルメ杵屋レストランは、2026年の年越しに向けた「年越しそば」を全国の対象店舗で予約販売する。「そじ坊」や「おらが蕎麦」などの専門店のそばを、自宅で楽しめる年末限定商品として用意する。 天ぷらやにしんなどを組み合わせた...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/718391/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-24",
+      "tags": [
+        "専門店"
+      ]
+    },
+    {
+      "id": "ssnp-8a8aba9e",
+      "title": "【藍屋】年越し生そばの予約受付中、新登場のにしんセットなど4商品を販売\n\t\t\t\t\t\t\t\t\t\t\t\t藍屋は、持ち帰り商品「年越し生そば」の予約を受け付けている。2026年12月10日から予約を開始した。受け渡し期間は12月28日～31日午後6時まで。藍屋全店で販売する。 自家製石臼挽きの生そばに、利尻昆布や本枯れ節を使...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/718372/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "id": "ssnp-fcb13771",
+      "title": "フロプレステージュ「迎春タルト」12月30日発売、焼き菓子&値引券の福袋も\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/718340/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2026-12-24",
+      "tags": [
+        "菓子"
+      ]
+    },
+    {
+      "id": "ssnp-74db15b0",
+      "title": "ファミマフードドライブ×千葉ジェッツデザインの回収ボックス、観戦前後にできる気軽な食支援\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/distribution/718341/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "流通",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "id": "ssnp-8ce30cf8",
+      "title": "ゴディバ「フォンダンショコラ ショコリキサー」を1月8日から販売、チョコレートづくしの濃厚な味わい\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/718320/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2026-12-24",
+      "tags": [
+        "チョコレート"
+      ]
+    },
+    {
+      "id": "ssnp-4a92556d",
+      "title": "「賀正ぴよりん」12月31日～1月3日に4日間限定販売、干支「未」のチョコをトッピング\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/718304/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "id": "ssnp-2b66c586",
+      "title": "「都こんぶ」の香水が登場、発売95周年記念　昆布の旨みや麦芽糖の甘さを表現、8800円\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/etc/718297/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "etc",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
       "id": "ssnp-10f42420",
-      "title": "【オリーブの丘】うにとイカのクリームスープパスタ発売、1月限定の前菜も登場\n\t\t\t\t\t\t\t\t\t\t\t\t全国に69店舗を展開する「オリーブの丘」は2027年1月1日、「うにとイカのクリームスープパスタ」など月替わり商品2品を全国の店舗で発売する。販売は1月下旬までを予定している。 新商品は、うにの濃厚な味わいを生かしたスー...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "【オリーブの丘】うにとイカのクリームスープパスタ発売、1月限定の前菜も登場\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/foodservice/718286/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -89,7 +332,7 @@
     },
     {
       "id": "ssnp-b80471a6",
-      "title": "スパイスキューブ、沖縄の水耕栽培装置にDAC搭載へ 商用での納入は国内初と発表\n\t\t\t\t\t\t\t\t\t\t\t\t企業の農業参入を支援するスパイスキューブ(大阪市北区)は12月10日、オオサカムセンデンキ(大阪市西区)の沖縄ショールーム(沖縄県豊見城市)に水耕栽培装置「AGROT720」を納入した。2027年2月には、大気中の二酸化...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "スパイスキューブ、沖縄の水耕栽培装置にDAC搭載へ 商用での納入は国内初と発表\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/etc/718205/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -254,119 +497,15 @@
       "tags": []
     },
     {
-      "id": "ryutsuu-1690afa8",
-      "title": "オークワ／シノプス「AI需要予測×自動納品」の実証実験、12月から4店舗で開始",
-      "url": "https://www.ryutsuu.biz/it/s122342.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "IT",
-      "date": "2026-12-23",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "ryutsuu-ba7b3d36",
-      "title": "スーパーサンシ／宅配アプリ内で「献立AI」提供開始、音声入力対応・特売情報と連携",
-      "url": "https://www.ryutsuu.biz/it/s122371.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "IT",
-      "date": "2026-12-23",
-      "tags": [
-        "スーパー",
-        "アプリ",
-        "AI",
-        "宅配"
-      ]
-    },
-    {
-      "id": "ryutsuu-7845f4a6",
-      "title": "エブリイ／就業規則の統合をDX、AI活用「LAWGUE」で作業工数を大幅削減へ",
-      "url": "https://www.ryutsuu.biz/it/s122311.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "IT",
-      "date": "2026-12-23",
-      "tags": [
-        "DX",
-        "AI",
-        "統合"
-      ]
-    },
-    {
-      "id": "ryutsuu-1017b3e8",
-      "title": "データ・ワン／購買データ付広告ID数が6500万を突破",
-      "url": "https://www.ryutsuu.biz/it/s122372.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "IT",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "id": "ryutsuu-b5e53f83",
-      "title": "ニトリHD／中国大陸に3店舗オープン、グループ店舗数は1112店舗に",
-      "url": "https://www.ryutsuu.biz/abroad/s122343.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "abroad",
-      "date": "2026-12-23",
-      "tags": [
-        "オープン",
-        "ニトリ"
-      ]
-    },
-    {
-      "id": "ryutsuu-3b1e89a4",
-      "title": "アダストリア／「ローリーズファーム」中国大陸に再上陸、上海市に新店舗オープン",
-      "url": "https://www.ryutsuu.biz/abroad/s122341.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "abroad",
-      "date": "2026-12-23",
-      "tags": [
-        "オープン",
-        "新店"
-      ]
-    },
-    {
-      "id": "ryutsuu-c30a9c1c",
-      "title": "フォーシーズ／静岡県「クア・アイナ 御殿場プレミアム・アウトレット店」オープン",
-      "url": "https://www.ryutsuu.biz/store/s122378.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-23",
-      "tags": [
-        "アウトレット",
-        "オープン"
-      ]
-    },
-    {
-      "id": "diamond-fcac582c",
-      "title": "なぜイトーヨーカ堂は「紙の雑誌」をつくったのか？「はとぼん」誕生の舞台裏",
-      "url": "https://diamond-rm.net/technology/567812/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "テクノロジー",
-      "date": "2026-12-23",
-      "tags": [
-        "イトーヨーカ堂"
-      ]
-    },
-    {
-      "id": "diamond-9cc2f465",
-      "title": "欧米と何が違う？業務スーパー、ロピアに見るインフレ下の日本型ディスカウンターの勝ち筋",
-      "url": "https://diamond-rm.net/management/567866/",
+      "id": "diamond-600ff523",
+      "title": "人通りが多くても売れない？セブン・ローソンで2000店舗開発したプロが明かす「立地の極意」",
+      "url": "https://diamond-rm.net/management/567054/",
       "source": "diamond-chain",
       "sourceName": "DCS",
       "category": "経営戦略",
       "date": "2026-12-23",
       "tags": [
-        "業務スーパー",
-        "スーパー",
-        "ロピア"
+        "ローソン"
       ]
     },
     {
@@ -416,6 +555,44 @@
       ]
     },
     {
+      "id": "diamond-3c674f7c",
+      "title": "ホテルと何が違う？ ショッピングセンターが儲かりにくい構造的な理由",
+      "url": "https://diamond-rm.net/management/566374/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-23",
+      "tags": [
+        "ショッピングセンター"
+      ]
+    },
+    {
+      "id": "diamond-9cc2f465",
+      "title": "欧米と何が違う？業務スーパー、ロピアに見るインフレ下の日本型ディスカウンターの勝ち筋",
+      "url": "https://diamond-rm.net/management/567866/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-23",
+      "tags": [
+        "業務スーパー",
+        "スーパー",
+        "ロピア"
+      ]
+    },
+    {
+      "id": "diamond-fcac582c",
+      "title": "なぜイトーヨーカ堂は「紙の雑誌」をつくったのか？「はとぼん」誕生の舞台裏",
+      "url": "https://diamond-rm.net/technology/567812/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "テクノロジー",
+      "date": "2026-12-23",
+      "tags": [
+        "イトーヨーカ堂"
+      ]
+    },
+    {
       "id": "diamond-800b5897",
       "title": "価格改定続くスナック菓子市場、節約志向強まり、消費の二極化進む",
       "url": "https://diamond-rm.net/sales-promotion/item-trend/565970/",
@@ -427,30 +604,6 @@
         "スナック",
         "価格改定",
         "菓子"
-      ]
-    },
-    {
-      "id": "diamond-600ff523",
-      "title": "人通りが多くても売れない？セブン・ローソンで2000店舗開発したプロが明かす「立地の極意」",
-      "url": "https://diamond-rm.net/management/567054/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-23",
-      "tags": [
-        "ローソン"
-      ]
-    },
-    {
-      "id": "diamond-3c674f7c",
-      "title": "ホテルと何が違う？ ショッピングセンターが儲かりにくい構造的な理由",
-      "url": "https://diamond-rm.net/management/566374/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-23",
-      "tags": [
-        "ショッピングセンター"
       ]
     },
     {
@@ -699,6 +852,96 @@
       "tags": []
     },
     {
+      "id": "ryutsuu-1690afa8",
+      "title": "オークワ／シノプス「AI需要予測×自動納品」の実証実験、12月から4店舗で開始",
+      "url": "https://www.ryutsuu.biz/it/s122342.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "IT",
+      "date": "2026-12-23",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "ryutsuu-ba7b3d36",
+      "title": "スーパーサンシ／宅配アプリ内で「献立AI」提供開始、音声入力対応・特売情報と連携",
+      "url": "https://www.ryutsuu.biz/it/s122371.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "IT",
+      "date": "2026-12-23",
+      "tags": [
+        "スーパー",
+        "アプリ",
+        "AI",
+        "宅配"
+      ]
+    },
+    {
+      "id": "ryutsuu-7845f4a6",
+      "title": "エブリイ／就業規則の統合をDX、AI活用「LAWGUE」で作業工数を大幅削減へ",
+      "url": "https://www.ryutsuu.biz/it/s122311.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "IT",
+      "date": "2026-12-23",
+      "tags": [
+        "DX",
+        "AI",
+        "統合"
+      ]
+    },
+    {
+      "id": "ryutsuu-1017b3e8",
+      "title": "データ・ワン／購買データ付広告ID数が6500万を突破",
+      "url": "https://www.ryutsuu.biz/it/s122372.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "IT",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "id": "ryutsuu-b5e53f83",
+      "title": "ニトリHD／中国大陸に3店舗オープン、グループ店舗数は1112店舗に",
+      "url": "https://www.ryutsuu.biz/abroad/s122343.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "abroad",
+      "date": "2026-12-23",
+      "tags": [
+        "オープン",
+        "ニトリ"
+      ]
+    },
+    {
+      "id": "ryutsuu-3b1e89a4",
+      "title": "アダストリア／「ローリーズファーム」中国大陸に再上陸、上海市に新店舗オープン",
+      "url": "https://www.ryutsuu.biz/abroad/s122341.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "abroad",
+      "date": "2026-12-23",
+      "tags": [
+        "オープン",
+        "新店"
+      ]
+    },
+    {
+      "id": "ryutsuu-c30a9c1c",
+      "title": "フォーシーズ／静岡県「クア・アイナ 御殿場プレミアム・アウトレット店」オープン",
+      "url": "https://www.ryutsuu.biz/store/s122378.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "店舗",
+      "date": "2026-12-23",
+      "tags": [
+        "アウトレット",
+        "オープン"
+      ]
+    },
+    {
       "id": "ryutsuu-9e1b4b01",
       "title": "スーパーマーケット／11月の既存店売上0.9％減",
       "url": "https://www.ryutsuu.biz/sales/s122313.html",
@@ -764,14 +1007,18 @@
       ]
     },
     {
-      "id": "diamond-0863bbe3",
-      "title": "第２４８回　渥美俊一の「分身」",
-      "url": "https://diamond-rm.net/life-career/546392/",
+      "id": "diamond-58af64ef",
+      "title": "コーナンがイオン九州の「ホームワイド」事業を買収へ！九州で勢力拡大",
+      "url": "https://diamond-rm.net/management/567961/",
       "source": "diamond-chain",
       "sourceName": "DCS",
-      "category": "life-career",
+      "category": "経営戦略",
       "date": "2026-12-22",
-      "tags": []
+      "tags": [
+        "コーナン",
+        "イオン",
+        "買収"
+      ]
     },
     {
       "id": "diamond-fa42c150",
@@ -793,20 +1040,6 @@
       "date": "2026-12-22",
       "tags": [
         "食品"
-      ]
-    },
-    {
-      "id": "diamond-58af64ef",
-      "title": "コーナンがイオン九州の「ホームワイド」事業を買収へ！九州で勢力拡大",
-      "url": "https://diamond-rm.net/management/567961/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-22",
-      "tags": [
-        "コーナン",
-        "イオン",
-        "買収"
       ]
     },
     {
@@ -1125,6 +1358,16 @@
       "tags": [
         "マクドナルド"
       ]
+    },
+    {
+      "id": "diamond-0863bbe3",
+      "title": "第２４８回　渥美俊一の「分身」",
+      "url": "https://diamond-rm.net/life-career/546392/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-22",
+      "tags": []
     },
     {
       "id": "ryutsuu-07232ac5",
@@ -1947,20 +2190,6 @@
       ]
     },
     {
-      "id": "ryutsuu-a9a128b1",
-      "title": "ドラッグストア 売上ランキング20社／1兆円企業が4社に、フード＆ドラッグ企業拡大",
-      "url": "https://www.ryutsuu.biz/strategy/s121811.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "経営",
-      "date": "2026-12-18",
-      "tags": [
-        "注目",
-        "ドラッグストア",
-        "ドラッグ"
-      ]
-    },
-    {
       "id": "ryutsuu-f2b1d6d9",
       "title": "カンリー／「お客様はなぜ口コミを書くのか？1200人調査で分かったきっかけ」セミナー1月8・12・13日開催",
       "url": "https://www.ryutsuu.biz/seminar/s121873.html",
@@ -2099,6 +2328,20 @@
       "date": "2026-12-18",
       "tags": [
         "外食"
+      ]
+    },
+    {
+      "id": "ryutsuu-a9a128b1",
+      "title": "ドラッグストア 売上ランキング20社／1兆円企業が4社に、フード＆ドラッグ企業拡大",
+      "url": "https://www.ryutsuu.biz/strategy/s121811.html",
+      "source": "ryutsuu",
+      "sourceName": "流通ニュース",
+      "category": "経営",
+      "date": "2026-12-18",
+      "tags": [
+        "注目",
+        "ドラッグストア",
+        "ドラッグ"
       ]
     },
     {
@@ -3170,258 +3413,6 @@
       "sourceName": "食品産業新聞",
       "category": "pr",
       "date": "2026-12-16",
-      "tags": []
-    },
-    {
-      "id": "ssnp-0251c1dc",
-      "title": "セブン‐イレブン、桔梗屋監修「ワッフルコーン 桔梗信玄餅味」を12月22日から数量限定発売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/distribution/716490/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "流通",
-      "date": "2026-12-16",
-      "tags": []
-    },
-    {
-      "id": "ryutsuu-e0659b87",
-      "title": "Quest Research／インテージと協業、AIインタビューで定性調査を効率化",
-      "url": "https://www.ryutsuu.biz/strategy/s121611.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "経営",
-      "date": "2026-12-16",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "diamond-9c28db9b",
-      "title": "そのAI任せのPOP、誰に向けてつくっていますか？「売れるPOP」の共通点",
-      "url": "https://diamond-rm.net/sales-promotion/pr-strategy/567191/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-16",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "diamond-724302a7",
-      "title": "ウエルシア薬局の新旗艦店「ハックドラッグ戸塚店」2つのフォーマットに100円ショップが融合",
-      "url": "https://diamond-rm.net/store/storevisit/565942/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-16",
-      "tags": [
-        "100円ショップ",
-        "ウエルシア",
-        "ドラッグ"
-      ]
-    },
-    {
-      "id": "ryutsuu-465b37f4",
-      "title": "JR東日本／「原宿駅旧駅舎跡地」にルミネ運営の商業施設27年4月オープン",
-      "url": "https://www.ryutsuu.biz/store/s121673.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-16",
-      "tags": [
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-c67a87e8",
-      "title": "コースカベイサイドストアーズ／新エリア3棟に飲食など11店舗27年春オープン",
-      "url": "https://www.ryutsuu.biz/store/s121679.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-16",
-      "tags": [
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-d18e6246",
-      "title": "ローソン／「アバター接客」導入エリア拡大、2027年度末に1000店舗目指す",
-      "url": "https://www.ryutsuu.biz/it/s121642.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "IT",
-      "date": "2026-12-16",
-      "tags": [
-        "ローソン"
-      ]
-    },
-    {
-      "id": "ryutsuu-8ca15fad",
-      "title": "オーケー／神奈川県横須賀市に「横須賀店」2027年2月オープン、売場面積2285m2",
-      "url": "https://www.ryutsuu.biz/store/s121643.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-16",
-      "tags": [
-        "オーケー",
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-5986293b",
-      "title": "ワークマン／リカバリーウェア「メディヒール」27年は最大2000万着・340億円の販売目指す",
-      "url": "https://www.ryutsuu.biz/commodity/s121612.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "商品",
-      "date": "2026-12-16",
-      "tags": [
-        "ワークマン"
-      ]
-    },
-    {
-      "id": "ryutsuu-ca0095ae",
-      "title": "小田急百貨店新宿店／「nishikawa shop」オープンで「スリープ＆ウェルネス」強化",
-      "url": "https://www.ryutsuu.biz/store/s121646.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-16",
-      "tags": [
-        "オープン",
-        "百貨店"
-      ]
-    },
-    {
-      "id": "ryutsuu-0cb4e2ef",
-      "title": "PPIH／11月の国内リテール既存店売上高0.9％減、訪日客による買い控えが発生",
-      "url": "https://www.ryutsuu.biz/sales/s121777.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "売上",
-      "date": "2026-12-16",
-      "tags": [
-        "PPIH",
-        "売上高"
-      ]
-    },
-    {
-      "id": "diamond-eba7ecc2",
-      "title": "巨大生け簀にバイオーダー定食も！東急ストアが「柏の葉店」で挑む新たな店舗改革",
-      "url": "https://diamond-rm.net/store/567222/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-16",
-      "tags": []
-    },
-    {
-      "id": "diamond-ff16e831",
-      "title": "第２４４回　「まるで魔術に引き寄せられるように――」",
-      "url": "https://diamond-rm.net/life-career/546388/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-16",
-      "tags": []
-    },
-    {
-      "id": "diamond-41262bb8",
-      "title": "カインズ、しゃぶ葉、ダイソー、カルビーに学ぶ、AI時代に勝ち残る企業の共通点",
-      "url": "https://diamond-rm.net/management/businessplan/567219/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-16",
-      "tags": [
-        "カインズ",
-        "AI"
-      ]
-    },
-    {
-      "id": "ryutsuu-0624c7de",
-      "title": "ニトリ／岩手県「宮古マリンコープDORA店」和歌山県「御坊店」2店舗同時オープン",
-      "url": "https://www.ryutsuu.biz/store/s121644.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-16",
-      "tags": [
-        "オープン",
-        "ニトリ"
-      ]
-    },
-    {
-      "id": "ryutsuu-06a1a38f",
-      "title": "コスモス薬品／大阪府・神奈川県に「ドラッグコスモス」計2店舗、27年6月新設",
-      "url": "https://www.ryutsuu.biz/store/s1216012.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-16",
-      "tags": [
-        "コスモス薬品",
-        "ドラッグ"
-      ]
-    },
-    {
-      "id": "ryutsuu-c0fb5e1c",
-      "title": "ジュン／コンセプトストア「V.A.（ヴイエー）」2店舗目を大阪・心斎橋にオープン",
-      "url": "https://www.ryutsuu.biz/store/s121647.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "店舗",
-      "date": "2026-12-16",
-      "tags": [
-        "オープン"
-      ]
-    },
-    {
-      "id": "ryutsuu-4d2fc429",
-      "title": "バルテス／消費税率引き下げに伴うシステム改修の支援サービス開始",
-      "url": "https://www.ryutsuu.biz/it/s121613.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "IT",
-      "date": "2026-12-16",
-      "tags": []
-    },
-    {
-      "id": "ryutsuu-6ec19509",
-      "title": "清涼飲料 売上ランキング／11月1位は「サントリー天然水 きりっと果実 2種のぶどう＆もも」",
-      "url": "https://www.ryutsuu.biz/pos/s121571.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "pos",
-      "date": "2026-12-15",
-      "tags": [
-        "飲料"
-      ]
-    },
-    {
-      "id": "ryutsuu-09e8701f",
-      "title": "DCM／一時停止中の「DCMオンライン」を閉店、新規ショップへ全面リニューアル",
-      "url": "https://www.ryutsuu.biz/ec/s121577.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "ec",
-      "date": "2026-12-15",
-      "tags": [
-        "リニューアル",
-        "DCM",
-        "閉店"
-      ]
-    },
-    {
-      "id": "diamond-74fb006d",
-      "title": "福島発、新ブランド牛「福粕花」と伝統の「あんぽ柿」で売場の活性化を提案",
-      "url": "https://diamond-rm.net/promotion/566123/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "promotion",
-      "date": "2026-12-15",
       "tags": []
     }
   ]
