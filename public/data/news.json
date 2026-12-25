@@ -1,6 +1,52 @@
 {
-  "lastUpdated": "2026-12-25T12:56:00.842Z",
+  "lastUpdated": "2026-12-25T22:22:22.594Z",
   "items": [
+    {
+      "id": "diamond-7056933c",
+      "title": "なぜ無印良品は今、お酒を売るのか？計画比約2倍を実現した商品開発の裏側",
+      "url": "https://diamond-rm.net/sales-promotion/567858/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-26",
+      "tags": [
+        "無印良品"
+      ]
+    },
+    {
+      "id": "diamond-affe4a89",
+      "title": "1位は「安くておいしい」と評判のあの商品！ 関西の人気スーパー「万代」の総菜売上ベスト10",
+      "url": "https://diamond-rm.net/life-career/life/567566/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-26",
+      "tags": [
+        "スーパー"
+      ]
+    },
+    {
+      "id": "diamond-20120025",
+      "title": "屋上プロレスに人気のゆるキャラ！群馬県民が愛するホームセンター・セキチューの世界",
+      "url": "https://diamond-rm.net/life-career/567829/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-26",
+      "tags": [
+        "ホームセンター"
+      ]
+    },
+    {
+      "id": "diamond-df21463d",
+      "title": "広島・八丁堀、あの有力チェーンの創業地と純度100％の老舗居酒屋を探訪",
+      "url": "https://diamond-rm.net/life-career/life/554226/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-26",
+      "tags": []
+    },
     {
       "id": "ryutsuu-5a21ec8e",
       "title": "スーパーマーケット／11月既存店売上ライフ0.4％減、ヤオコー横ばい",
@@ -198,6 +244,30 @@
       ]
     },
     {
+      "id": "diamond-c95fedb9",
+      "title": "PPIHとトライアルHDの通期決算を大解剖！　強力な成長の源泉と背景",
+      "url": "https://diamond-rm.net/market/accounting/556470/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "市場動向",
+      "date": "2026-12-25",
+      "tags": [
+        "トライアル",
+        "PPIH",
+        "決算"
+      ]
+    },
+    {
+      "id": "diamond-015a8003",
+      "title": "第２５１回　武川淑、最後の講義",
+      "url": "https://diamond-rm.net/life-career/546395/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-25",
+      "tags": []
+    },
+    {
       "id": "diamond-7180498b",
       "title": "Temu、TikTok台頭のなか楽天市場はどう戦うのか？松村亮副社長が語る「10兆円」の道",
       "url": "https://diamond-rm.net/management/567300/",
@@ -221,30 +291,6 @@
       "tags": [
         "AI"
       ]
-    },
-    {
-      "id": "diamond-c95fedb9",
-      "title": "PPIHとトライアルHDの通期決算を大解剖！　強力な成長の源泉と背景",
-      "url": "https://diamond-rm.net/market/accounting/556470/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "市場動向",
-      "date": "2026-12-25",
-      "tags": [
-        "トライアル",
-        "PPIH",
-        "決算"
-      ]
-    },
-    {
-      "id": "diamond-015a8003",
-      "title": "第２５１回　武川淑、最後の講義",
-      "url": "https://diamond-rm.net/life-career/546395/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-25",
-      "tags": []
     },
     {
       "id": "diamond-03a8d197",
@@ -478,30 +524,6 @@
       ]
     },
     {
-      "id": "diamond-76e4d991",
-      "title": "イオンvsセブン、インフレ時代を制するのはどちらか？2大小売グループの経営課題",
-      "url": "https://diamond-rm.net/market/567818/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "市場動向",
-      "date": "2026-12-24",
-      "tags": [
-        "イオン"
-      ]
-    },
-    {
-      "id": "diamond-c57ed078",
-      "title": "衣料品市場のデフレで逆風強まる2027年  量販店は「お値打ち」をどう取り戻すか",
-      "url": "https://diamond-rm.net/ec-epayment/ec/567946/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "ec-epayment",
-      "date": "2026-12-24",
-      "tags": [
-        "衣料品"
-      ]
-    },
-    {
       "id": "diamond-258f368a",
       "title": "業態別　主要店舗月次実績＝2026年11月度",
       "url": "https://diamond-rm.net/retaildata/568250/",
@@ -510,18 +532,6 @@
       "category": "retaildata",
       "date": "2026-12-24",
       "tags": []
-    },
-    {
-      "id": "diamond-b0153a1f",
-      "title": "【特別レポート】タワーレコード・東武百貨店・くら寿司も採用！店舗サイネージ活用術",
-      "url": "https://diamond-rm.net/promotion/567171/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "promotion",
-      "date": "2026-12-24",
-      "tags": [
-        "百貨店"
-      ]
     },
     {
       "id": "diamond-4b9a45d3",
@@ -571,6 +581,42 @@
         "コーナン",
         "出店",
         "新店"
+      ]
+    },
+    {
+      "id": "diamond-76e4d991",
+      "title": "イオンvsセブン、インフレ時代を制するのはどちらか？2大小売グループの経営課題",
+      "url": "https://diamond-rm.net/market/567818/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "市場動向",
+      "date": "2026-12-24",
+      "tags": [
+        "イオン"
+      ]
+    },
+    {
+      "id": "diamond-c57ed078",
+      "title": "衣料品市場のデフレで逆風強まる2027年  量販店は「お値打ち」をどう取り戻すか",
+      "url": "https://diamond-rm.net/ec-epayment/ec/567946/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "ec-epayment",
+      "date": "2026-12-24",
+      "tags": [
+        "衣料品"
+      ]
+    },
+    {
+      "id": "diamond-b0153a1f",
+      "title": "【特別レポート】タワーレコード・東武百貨店・くら寿司も採用！店舗サイネージ活用術",
+      "url": "https://diamond-rm.net/promotion/567171/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "promotion",
+      "date": "2026-12-24",
+      "tags": [
+        "百貨店"
       ]
     },
     {
@@ -1462,16 +1508,6 @@
       ]
     },
     {
-      "id": "diamond-36820256",
-      "title": "2026年実施ディスプレイコンテスト",
-      "url": "https://diamond-rm.net/sales-promotion/pr-strategy/565969/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
       "id": "ssnp-9ac758e4",
       "title": "食品容器環境美化協会、環境美化教育の最優秀校4校を決定　海岸清掃やアルミ缶回収など地域と連携した活動を評価\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/beverage/717946/",
@@ -1743,6 +1779,16 @@
       "tags": [
         "マクドナルド"
       ]
+    },
+    {
+      "id": "diamond-36820256",
+      "title": "2026年実施ディスプレイコンテスト",
+      "url": "https://diamond-rm.net/sales-promotion/pr-strategy/565969/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-22",
+      "tags": []
     },
     {
       "id": "ryutsuu-674d5b5f",
@@ -3387,56 +3433,6 @@
       "tags": [
         "ベイシア",
         "専門店"
-      ]
-    },
-    {
-      "id": "diamond-bd82be9c",
-      "title": "イオンとU.S.M.Hが共同開発した新モデル店舗 「フードスタイル日本橋浜町店」を現地取材",
-      "url": "https://diamond-rm.net/store/newstorereport/567406/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-17",
-      "tags": [
-        "イオン"
-      ]
-    },
-    {
-      "id": "diamond-7c166540",
-      "title": "女子高生4人の思いがマクドナルドを動かした！経営幹部に聞く出店戦略の変化",
-      "url": "https://diamond-rm.net/management/567426/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-17",
-      "tags": [
-        "マクドナルド",
-        "出店"
-      ]
-    },
-    {
-      "id": "diamond-aa37b08f",
-      "title": "予想どおり青果の相場は急落へ！　利益確保のカギはあの料理？",
-      "url": "https://diamond-rm.net/sales-promotion/product-strategy/565946/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-17",
-      "tags": [
-        "青果"
-      ]
-    },
-    {
-      "id": "ryutsuu-bb672dad",
-      "title": "ビートレンド／「脱・紙とプラのリアルカード！会員証アプリ化の進め方と成功事例」セミナー12月17日アーカイブ配信",
-      "url": "https://www.ryutsuu.biz/seminar/s120480.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "seminar",
-      "date": "2026-12-17",
-      "tags": [
-        "PR",
-        "アプリ"
       ]
     }
   ]
