@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T22:22:22.594Z",
+  "lastUpdated": "2026-12-26T04:08:16.390Z",
   "items": [
     {
       "id": "diamond-7056933c",
@@ -44,6 +44,48 @@
       "source": "diamond-chain",
       "sourceName": "DCS",
       "category": "life-career",
+      "date": "2026-12-26",
+      "tags": []
+    },
+    {
+      "id": "diamond-34e91f48",
+      "title": "流通秀書　第61回『スーパーマーケットA&P』　鳥羽欽一郎/著",
+      "url": "https://diamond-rm.net/life-career/560419/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-26",
+      "tags": [
+        "スーパー"
+      ]
+    },
+    {
+      "id": "ssnp-346374c1",
+      "title": "ハートブレッドアンティーク「スモアチョコリング」発売、ふわとろマシュマロ×サクッとクラッカーのハイブリッド食感\n\t\t\t\t\t\t\t\t\t\t\t\tオールハーツ･カンパニーは、ベーカリーブランド「ハートブレッドアンティーク」と、ねこをモチーフとしたフードブランド「ねこねこ」で、2026年12月26日から順次、バレンタインシーズンに向けた季節限定商品4品を発売する。 ...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/717722/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2026-12-26",
+      "tags": []
+    },
+    {
+      "id": "ssnp-2d4c7ffd",
+      "title": "クラブハリエ「バレンタインコレクション 2027」新作ホワイトチョコのショコラバームやコラボ商品も登場\n\t\t\t\t\t\t\t\t\t\t\t\tクラブハリエは、2027年1月4日から2月14日までの間、「クラブハリエ バレンタインコレクション 2027」を開催する。 【画像一覧はこちら】 〈「クラブハリエ バレンタインコレクション 2027」ラインアップ〉 ◆「...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/715177/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2026-12-26",
+      "tags": []
+    },
+    {
+      "id": "ssnp-6e81e900",
+      "title": "もち吉「2027年福袋」12月28日予約開始　約4.73kgの米菓入り1万円福袋や保冷バッグ付きも\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/718039/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
       "date": "2026-12-26",
       "tags": []
     },
@@ -317,7 +359,7 @@
     },
     {
       "id": "ssnp-76c1f0b0",
-      "title": "松のや「厚切り角煮かつ定食」発売、コンセプトは“ほろっほろのご褒美”\n\t\t\t\t\t\t\t\t\t\t\t\t松のやは2027年1月6日午後3時から、「厚切り角煮かつ定食」を全国の店舗（一部店舗を除く）で発売する。 「特製だれで味わう ほろっほろのご褒美」をコンセプトに、じっくり時間をかけて柔らかく仕上げた厚切りの豚角煮を、衣で...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "松のや「厚切り角煮かつ定食」発売、コンセプトは“ほろっほろのご褒美”\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/foodservice/718596/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -327,7 +369,7 @@
     },
     {
       "id": "ssnp-4fec2764",
-      "title": "ジョイフルのモーニングは何時でも注文可能、「まんぞくモーニング」人気メニューランキング発表\n\t\t\t\t\t\t\t\t\t\t\t\tファミリーレストランのジョイフルは、営業時間中いつでも注文できる「まんぞくモーニング」の2026年11月販売実績に基づく人気ランキングTOP3を発表した。 「まんぞくモーニング」は、全5商品をドリンクバー付きで提供するメ...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "ジョイフルのモーニングは何時でも注文可能、「まんぞくモーニング」人気メニューランキング発表\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/foodservice/718579/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -524,16 +566,6 @@
       ]
     },
     {
-      "id": "diamond-258f368a",
-      "title": "業態別　主要店舗月次実績＝2026年11月度",
-      "url": "https://diamond-rm.net/retaildata/568250/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "retaildata",
-      "date": "2026-12-24",
-      "tags": []
-    },
-    {
       "id": "diamond-4b9a45d3",
       "title": "第２５０回　別格の先生",
       "url": "https://diamond-rm.net/life-career/546394/",
@@ -582,6 +614,16 @@
         "出店",
         "新店"
       ]
+    },
+    {
+      "id": "diamond-258f368a",
+      "title": "業態別　主要店舗月次実績＝2026年11月度",
+      "url": "https://diamond-rm.net/retaildata/568250/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "retaildata",
+      "date": "2026-12-24",
+      "tags": []
     },
     {
       "id": "diamond-76e4d991",
@@ -3385,55 +3427,6 @@
       "category": "foodservice",
       "date": "2026-12-17",
       "tags": []
-    },
-    {
-      "id": "ssnp-932642e5",
-      "title": "松屋「100％ビーフハンバーグ」発売　200gのハンバーグ、濃厚トマトソースとうまトマソースから選べる\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/716807/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-17",
-      "tags": [
-        "松屋"
-      ]
-    },
-    {
-      "id": "ryutsuu-8c7bea16",
-      "title": "OICグループ／調味料開発メーカー「三和フード」を買収、全株式を取得",
-      "url": "https://www.ryutsuu.biz/strategy/s121742.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "経営",
-      "date": "2026-12-17",
-      "tags": [
-        "買収"
-      ]
-    },
-    {
-      "id": "diamond-281c41a6",
-      "title": "【動画】特集担当記者が語るサミットの「得体の知れない強さ」の全貌",
-      "url": "https://diamond-rm.net/management/567103/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-17",
-      "tags": [
-        "サミット"
-      ]
-    },
-    {
-      "id": "diamond-677efe3c",
-      "title": "バイオーダーのタコス専門店も！ベイシアの新フォーマット「ココトク！」2号店を速報",
-      "url": "https://diamond-rm.net/store/567441/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "店舗",
-      "date": "2026-12-17",
-      "tags": [
-        "ベイシア",
-        "専門店"
-      ]
     }
   ]
 }
