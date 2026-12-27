@@ -1,6 +1,52 @@
 {
-  "lastUpdated": "2026-12-27T12:29:32.135Z",
+  "lastUpdated": "2026-12-27T21:47:10.773Z",
   "items": [
+    {
+      "id": "diamond-22f9d3f6",
+      "title": "日商30倍、300人の行列！DoleがJO1、INIと仕掛ける「推し活マーケティング」",
+      "url": "https://diamond-rm.net/technology/567850/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "テクノロジー",
+      "date": "2026-12-28",
+      "tags": []
+    },
+    {
+      "id": "diamond-1c30d3b4",
+      "title": "バロー、オーケ、万代、ライフ──2026年の関西のスーパー8社の戦略店舗を一挙紹介！",
+      "url": "https://diamond-rm.net/management/businessplan/568463/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-28",
+      "tags": [
+        "スーパー",
+        "ライフ"
+      ]
+    },
+    {
+      "id": "diamond-fb7ffc07",
+      "title": "日本屈指のアウトドア専門店「WILD-1」を生んだ、栃木のホームセンター・カンセキの世界",
+      "url": "https://diamond-rm.net/life-career/567880/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-28",
+      "tags": [
+        "ホームセンター",
+        "専門店"
+      ]
+    },
+    {
+      "id": "diamond-ef46987e",
+      "title": "昭和の雰囲気を今も感じさせる、新潟名物・バスセンターカレー",
+      "url": "https://diamond-rm.net/life-career/life/554253/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-28",
+      "tags": []
+    },
     {
       "id": "diamond-081325b7",
       "title": "ロピア南九州上陸、バロー×コーナンの新店も始動！【2027年注目の新店計画まとめ】",
@@ -28,6 +74,16 @@
       ]
     },
     {
+      "id": "diamond-f4152e47",
+      "title": "首里を歩き、名護で元祖ソーキそばを味わう",
+      "url": "https://diamond-rm.net/life-career/life/554242/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-27",
+      "tags": []
+    },
+    {
       "id": "diamond-124f473e",
       "title": "食品値上げの勢いは衰えず？ 2026年は加工食品が前年比45％増、人件費高も重荷に",
       "url": "https://diamond-rm.net/market/568244/",
@@ -39,16 +95,6 @@
         "値上げ",
         "食品"
       ]
-    },
-    {
-      "id": "diamond-f4152e47",
-      "title": "首里を歩き、名護で元祖ソーキそばを味わう",
-      "url": "https://diamond-rm.net/life-career/life/554242/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-27",
-      "tags": []
     },
     {
       "id": "ssnp-dd5d93b5",
@@ -94,30 +140,6 @@
       "tags": []
     },
     {
-      "id": "diamond-7056933c",
-      "title": "なぜ無印良品は今、お酒を売るのか？計画比約2倍を実現した商品開発の裏側",
-      "url": "https://diamond-rm.net/sales-promotion/567858/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-26",
-      "tags": [
-        "無印良品"
-      ]
-    },
-    {
-      "id": "diamond-affe4a89",
-      "title": "1位は「安くておいしい」と評判のあの商品！ 関西の人気スーパー「万代」の総菜売上ベスト10",
-      "url": "https://diamond-rm.net/life-career/life/567566/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-26",
-      "tags": [
-        "スーパー"
-      ]
-    },
-    {
       "id": "diamond-34e91f48",
       "title": "流通秀書　第61回『スーパーマーケットA&P』　鳥羽欽一郎/著",
       "url": "https://diamond-rm.net/life-career/560419/",
@@ -140,15 +162,27 @@
       "tags": []
     },
     {
-      "id": "diamond-20120025",
-      "title": "屋上プロレスに人気のゆるキャラ！群馬県民が愛するホームセンター・セキチューの世界",
-      "url": "https://diamond-rm.net/life-career/567829/",
+      "id": "diamond-affe4a89",
+      "title": "1位は「安くておいしい」と評判のあの商品！ 関西の人気スーパー「万代」の総菜売上ベスト10",
+      "url": "https://diamond-rm.net/life-career/life/567566/",
       "source": "diamond-chain",
       "sourceName": "DCS",
       "category": "life-career",
       "date": "2026-12-26",
       "tags": [
-        "ホームセンター"
+        "スーパー"
+      ]
+    },
+    {
+      "id": "diamond-7056933c",
+      "title": "なぜ無印良品は今、お酒を売るのか？計画比約2倍を実現した商品開発の裏側",
+      "url": "https://diamond-rm.net/sales-promotion/567858/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-26",
+      "tags": [
+        "無印良品"
       ]
     },
     {
@@ -180,6 +214,18 @@
       "category": "菓子",
       "date": "2026-12-26",
       "tags": []
+    },
+    {
+      "id": "diamond-20120025",
+      "title": "屋上プロレスに人気のゆるキャラ！群馬県民が愛するホームセンター・セキチューの世界",
+      "url": "https://diamond-rm.net/life-career/567829/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-26",
+      "tags": [
+        "ホームセンター"
+      ]
     },
     {
       "id": "ryutsuu-5a21ec8e",
@@ -353,6 +399,16 @@
       ]
     },
     {
+      "id": "diamond-015a8003",
+      "title": "第２５１回　武川淑、最後の講義",
+      "url": "https://diamond-rm.net/life-career/546395/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-25",
+      "tags": []
+    },
+    {
       "id": "diamond-178cd6ef",
       "title": "ジョイフル本田とアークランズ、経営統合で最終合意！27年6月に「アークジョイHD」発足へ",
       "url": "https://diamond-rm.net/management/568601/",
@@ -363,30 +419,6 @@
       "tags": [
         "統合"
       ]
-    },
-    {
-      "id": "diamond-c95fedb9",
-      "title": "PPIHとトライアルHDの通期決算を大解剖！　強力な成長の源泉と背景",
-      "url": "https://diamond-rm.net/market/accounting/556470/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "市場動向",
-      "date": "2026-12-25",
-      "tags": [
-        "トライアル",
-        "PPIH",
-        "決算"
-      ]
-    },
-    {
-      "id": "diamond-015a8003",
-      "title": "第２５１回　武川淑、最後の講義",
-      "url": "https://diamond-rm.net/life-career/546395/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-25",
-      "tags": []
     },
     {
       "id": "diamond-7180498b",
@@ -425,6 +457,20 @@
       "tags": [
         "スーパー",
         "開業"
+      ]
+    },
+    {
+      "id": "diamond-c95fedb9",
+      "title": "PPIHとトライアルHDの通期決算を大解剖！　強力な成長の源泉と背景",
+      "url": "https://diamond-rm.net/market/accounting/556470/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "市場動向",
+      "date": "2026-12-25",
+      "tags": [
+        "トライアル",
+        "PPIH",
+        "決算"
       ]
     },
     {
@@ -1092,18 +1138,6 @@
       "tags": []
     },
     {
-      "id": "diamond-600ff523",
-      "title": "人通りが多くても売れない？セブン・ローソンで2000店舗開発したプロが明かす「立地の極意」",
-      "url": "https://diamond-rm.net/management/567054/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-23",
-      "tags": [
-        "ローソン"
-      ]
-    },
-    {
       "id": "diamond-9cc2f465",
       "title": "欧米と何が違う？業務スーパー、ロピアに見るインフレ下の日本型ディスカウンターの勝ち筋",
       "url": "https://diamond-rm.net/management/567866/",
@@ -1423,6 +1457,18 @@
       "category": "foodservice",
       "date": "2026-12-23",
       "tags": []
+    },
+    {
+      "id": "diamond-600ff523",
+      "title": "人通りが多くても売れない？セブン・ローソンで2000店舗開発したプロが明かす「立地の極意」",
+      "url": "https://diamond-rm.net/management/567054/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-23",
+      "tags": [
+        "ローソン"
+      ]
     },
     {
       "id": "ryutsuu-7d5b6af4",
@@ -3395,46 +3441,6 @@
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "菓子",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "id": "ssnp-25a1cdf4",
-      "title": "【ねんりん家】紅白カラーの「初春のストレートバーム」を年末年始限定で発売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/snack/716942/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "菓子",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "id": "ssnp-0e35905f",
-      "title": "チョコブランド「カファレル」福袋全4種、3240円から　公式オンラインショップ限定販売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/snack/716921/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "菓子",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "id": "ssnp-d5868318",
-      "title": "【ミスド福袋2027】今年は店頭販売のみ、予約券配布は18日から\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/snack/716920/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "菓子",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "id": "ssnp-060897a5",
-      "title": "牛角焼肉食堂、3,000円分クーポンやオリジナルグッズ入り福袋を3,300円で販売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/716908/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
       "date": "2026-12-17",
       "tags": []
     }
