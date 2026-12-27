@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T21:17:03.478Z",
+  "lastUpdated": "2026-12-27T03:50:46.050Z",
   "items": [
     {
       "id": "diamond-081325b7",
@@ -39,6 +39,46 @@
         "値上げ",
         "食品"
       ]
+    },
+    {
+      "id": "diamond-f4152e47",
+      "title": "首里を歩き、名護で元祖ソーキそばを味わう",
+      "url": "https://diamond-rm.net/life-career/life/554242/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-27",
+      "tags": []
+    },
+    {
+      "id": "ssnp-53a38e23",
+      "title": "【12月28日発売】サブウェイ「2027年福袋」は5,000円分の割引チケットだけで元が取れる、Tabioコラボソックスや野菜柄巾着も\n\t\t\t\t\t\t\t\t\t\t\t\tサブウェイは2026年12月28日から、全国の店舗(レジャー施設内店舗等、一部店舗を除く)で「2027年 サブウェイ福袋」(税込5,000円)を数量限定で販売する。 【サブウェイ「2027年福袋」の中身はこちら】 予約や...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/717278/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-27",
+      "tags": []
+    },
+    {
+      "id": "ssnp-1489586c",
+      "title": "ピザ2枚+サイド約1kg、最大5,000円相当の「福クーポン」付き!『ドミノのお重セット』12月28日発売\n\t\t\t\t\t\t\t\t\t\t\t\tドミノ･ピザ ジャパンは、2026年12月28日から2027年1月11日までの期間限定で、オンライン限定の「ドミノのお重セット」(デリバリー税込4,999円～/持ち帰り税込4,399円～)を販売する。 好きなSサイズピザ...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/716502/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-27",
+      "tags": []
+    },
+    {
+      "id": "ssnp-a69257bc",
+      "title": "ジェラート ピケ カフェ「2027年福袋」は3種類、クレープベアのぬいぐるみ入り8,000円セットも\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/718494/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2026-12-27",
+      "tags": []
     },
     {
       "id": "diamond-7056933c",
@@ -100,7 +140,7 @@
     },
     {
       "id": "ssnp-346374c1",
-      "title": "ハートブレッドアンティーク「スモアチョコリング」発売、ふわとろマシュマロ×サクッとクラッカーのハイブリッド食感\n\t\t\t\t\t\t\t\t\t\t\t\tオールハーツ･カンパニーは、ベーカリーブランド「ハートブレッドアンティーク」と、ねこをモチーフとしたフードブランド「ねこねこ」で、2026年12月26日から順次、バレンタインシーズンに向けた季節限定商品4品を発売する。 ...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "ハートブレッドアンティーク「スモアチョコリング」発売、ふわとろマシュマロ×サクッとクラッカーのハイブリッド食感\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/snack/717722/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -110,7 +150,7 @@
     },
     {
       "id": "ssnp-2d4c7ffd",
-      "title": "クラブハリエ「バレンタインコレクション 2027」新作ホワイトチョコのショコラバームやコラボ商品も登場\n\t\t\t\t\t\t\t\t\t\t\t\tクラブハリエは、2027年1月4日から2月14日までの間、「クラブハリエ バレンタインコレクション 2027」を開催する。 【画像一覧はこちら】 〈「クラブハリエ バレンタインコレクション 2027」ラインアップ〉 ◆「...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "クラブハリエ「バレンタインコレクション 2027」新作ホワイトチョコのショコラバームやコラボ商品も登場\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/snack/715177/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -3396,46 +3436,6 @@
       "tags": [
         "社長"
       ]
-    },
-    {
-      "id": "ssnp-159ac79c",
-      "title": "【2日間限定】幸楽苑「郡山ブラック」税込500円　「郡山ブラック素らーめん餃子セット」も同額で販売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/716880/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "id": "ssnp-daecb556",
-      "title": "ゴンチャ、2色のおもちパールを合わせた「もっちり抹茶 ミルクティー」を発売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/716859/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "id": "ssnp-9fd8c520",
-      "title": "グラッチェガーデンズ、人気メニュー5品が半額になるクーポン祭り開催中【12月21日まで】\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/716861/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "id": "ssnp-a074eeca",
-      "title": "文明堂「新春開運箱」発売　干支ふきん付き、カステラ巻や栗饅頭など7種入り　お年賀向け商品も登場\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/snack/716846/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "菓子",
-      "date": "2026-12-17",
-      "tags": []
     }
   ]
 }
