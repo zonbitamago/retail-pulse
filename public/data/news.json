@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T22:59:07.152Z",
+  "lastUpdated": "2026-12-30T04:33:22.434Z",
   "items": [
     {
       "id": "diamond-63cc1506",
@@ -47,6 +47,41 @@
       "source": "diamond-chain",
       "sourceName": "DCS",
       "category": "life-career",
+      "date": "2026-12-30",
+      "tags": []
+    },
+    {
+      "id": "diamond-f325acee",
+      "title": "「NRF EUROPE」現地レポート　SCM×ユニファイドコマースの小売革新",
+      "url": "https://diamond-rm.net/management/supply-chain/565944/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-30",
+      "tags": [
+        "SC"
+      ]
+    },
+    {
+      "id": "ssnp-35bbdba2",
+      "title": "シャトレーゼ「成人の日スイーツ」発売　花をイメージしたケーキやフルーツミルクレープなど3品\n\t\t\t\t\t\t\t\t\t\t\t\t菓子専門店「シャトレーゼ」は、2027年1月8日から、成人の日向けスイーツ3品を販売する。皆で楽しめるデコレーションケーキのほか、1人用のフルーツミルクレープやクレーム・ダンジュをそろえる。 【画像7点】シャトレーゼ「成...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/718326/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2026-12-30",
+      "tags": [
+        "専門店",
+        "菓子"
+      ]
+    },
+    {
+      "id": "ssnp-f160e1cb",
+      "title": "【藤一番】新春限定「正月らーめん」など全13種を5日間限定で販売、先着2.5万人にフリーパス配布も\n\t\t\t\t\t\t\t\t\t\t\t\t名古屋らーめん「藤一番」は、2027年1月1日から1月5日までの5日間、新春限定メニュー全13種を販売する。期間中は「トッピングフリーパス」の配布や、元日限定の子ども向けプレゼント企画も実施する。 ラインアップは、「正月...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/717745/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
       "date": "2026-12-30",
       "tags": []
     },
@@ -135,7 +170,7 @@
     },
     {
       "id": "ssnp-71e7efac",
-      "title": "築地銀だこ「福袋」3種を1月1日発売　たこ焼引換券2～12枚、1,200円から\n\t\t\t\t\t\t\t\t\t\t\t\t築地銀だこは2027年1月1日から、全国の築地銀だこ店舗と近隣の特設会場（一部店舗を除く）で、数量限定の「ぜったいお得な!! 福袋」を発売する。一部店舗では先行販売も実施する。 福袋は税込1,200円、3,600円、6,...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "築地銀だこ「福袋」3種を1月1日発売　たこ焼引換券2～12枚、1,200円から\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/foodservice/718712/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
@@ -145,15 +180,13 @@
     },
     {
       "id": "ssnp-1d50215c",
-      "title": "甘味処鎌倉「2027年福袋」発売、モンチッチコラボ桐箱入りのわらびもちや釜揚げわらびもちの新作など6点\n\t\t\t\t\t\t\t\t\t\t\t\tわらびもち専門店「甘味処鎌倉」は、2026年12月30日から2027年1月11日までの間、国内店舗(一部店舗除く)の店頭で「甘味処鎌倉 2027年福袋」(税込3,900円)を販売する。ネット予約は実施せず、店頭販売のみと...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "甘味処鎌倉「2027年福袋」発売、モンチッチコラボ桐箱入りのわらびもちや釜揚げわらびもちの新作など6点\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/snack/718111/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "菓子",
       "date": "2026-12-29",
-      "tags": [
-        "専門店"
-      ]
+      "tags": []
     },
     {
       "id": "ssnp-d9d521a0",
@@ -271,16 +304,6 @@
       "tags": [
         "AI"
       ]
-    },
-    {
-      "id": "diamond-573a2f1c",
-      "title": "第２５２回　「１人前を食べきる」ということ",
-      "url": "https://diamond-rm.net/life-career/546396/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-28",
-      "tags": []
     },
     {
       "id": "diamond-032bc7d8",
@@ -500,6 +523,16 @@
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "菓子",
+      "date": "2026-12-28",
+      "tags": []
+    },
+    {
+      "id": "diamond-573a2f1c",
+      "title": "第２５２回　「１人前を食べきる」ということ",
+      "url": "https://diamond-rm.net/life-career/546396/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
       "date": "2026-12-28",
       "tags": []
     },
@@ -860,19 +893,6 @@
       ]
     },
     {
-      "id": "diamond-7180498b",
-      "title": "Temu、TikTok台頭のなか楽天市場はどう戦うのか？松村亮副社長が語る「10兆円」の道",
-      "url": "https://diamond-rm.net/management/567300/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-25",
-      "tags": [
-        "楽天",
-        "社長"
-      ]
-    },
-    {
       "id": "diamond-03a8d197",
       "title": "イズミ、愛媛県初の「ゆめタウン四国中央」を27年春に開業【週刊スーパーマーケットニュース】",
       "url": "https://diamond-rm.net/store/568221/",
@@ -1065,6 +1085,19 @@
       "date": "2026-12-25",
       "tags": [
         "マクドナルド"
+      ]
+    },
+    {
+      "id": "diamond-7180498b",
+      "title": "Temu、TikTok台頭のなか楽天市場はどう戦うのか？松村亮副社長が語る「10兆円」の道",
+      "url": "https://diamond-rm.net/management/567300/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-25",
+      "tags": [
+        "楽天",
+        "社長"
       ]
     },
     {
@@ -3423,38 +3456,6 @@
       "category": "foodservice",
       "date": "2026-12-18",
       "tags": []
-    },
-    {
-      "id": "ssnp-d8a8bff5",
-      "title": "大戸屋、国産黒毛和牛150g使用の「国産黒毛和牛のすき鍋」を3万食限定販売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/717377/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-18",
-      "tags": []
-    },
-    {
-      "id": "ssnp-714b7d94",
-      "title": "日本スポーツ協会、国スポの将来構想を提示　大塚製薬は競技現場の知見を生活者の健康づくりに\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/beverage/717364/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "飲料",
-      "date": "2026-12-18",
-      "tags": []
-    },
-    {
-      "id": "ssnp-21f39db3",
-      "title": "スターバックス、2027年干支「ひつじ」グッズなど15品発売　マグやベアリスタ、タンブラーなど\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/717280/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-18",
-      "tags": [
-        "スターバックス"
-      ]
     }
   ]
 }
