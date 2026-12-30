@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T04:33:22.434Z",
+  "lastUpdated": "2026-12-30T13:30:53.742Z",
   "items": [
     {
       "id": "diamond-63cc1506",
@@ -44,6 +44,16 @@
       "id": "diamond-da00f543",
       "title": "居酒屋での一言に導かれ　愛媛・大三島で絶品海鮮丼",
       "url": "https://diamond-rm.net/life-career/life/559600/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-30",
+      "tags": []
+    },
+    {
+      "id": "diamond-05a8cbf2",
+      "title": "第２５４回　コロナ禍の時代に",
+      "url": "https://diamond-rm.net/life-career/546398/",
       "source": "diamond-chain",
       "sourceName": "DCS",
       "category": "life-career",
@@ -157,18 +167,6 @@
       ]
     },
     {
-      "id": "diamond-9aff872a",
-      "title": "ストロー1本から200万円の噴水まで！ 私が最も感動したホームセンター「ハンズマン」の世界",
-      "url": "https://diamond-rm.net/life-career/568190/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-29",
-      "tags": [
-        "ホームセンター"
-      ]
-    },
-    {
       "id": "ssnp-71e7efac",
       "title": "築地銀だこ「福袋」3種を1月1日発売　たこ焼引換券2～12枚、1,200円から\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/foodservice/718712/",
@@ -207,6 +205,18 @@
       "category": "菓子",
       "date": "2026-12-29",
       "tags": []
+    },
+    {
+      "id": "diamond-9aff872a",
+      "title": "ストロー1本から200万円の噴水まで！ 私が最も感動したホームセンター「ハンズマン」の世界",
+      "url": "https://diamond-rm.net/life-career/568190/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-29",
+      "tags": [
+        "ホームセンター"
+      ]
     },
     {
       "id": "ryutsuu-423b7682",
@@ -3446,16 +3456,6 @@
         "ローソン",
         "外食"
       ]
-    },
-    {
-      "id": "ssnp-f601b8c8",
-      "title": "【ステーキのあさくま福袋】4644円・5400円・5724円の3種類、最大1万3912円相当の「2027HAPPY BAG」12月26日から販売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/717386/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-18",
-      "tags": []
     }
   ]
 }
