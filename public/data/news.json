@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T23:10:56.740Z",
+  "lastUpdated": "2026-12-31T04:41:14.995Z",
   "items": [
     {
       "id": "diamond-2dbf77e0",
@@ -49,18 +49,27 @@
       "tags": []
     },
     {
-      "id": "diamond-8e59ad4c",
-      "title": "物価高でも売れる！ 食品スーパー・生協4者が明かす2026年“付加価値型PB”売れ筋",
-      "url": "https://diamond-rm.net/sales-promotion/568093/",
+      "id": "ssnp-a646188f",
+      "title": "【1月1日発売】ゴディバ「2027ニューイヤー ハッピーバッグ」全3種、キルティングバッグに限定チョコやクッキーを詰め合わせ\n\t\t\t\t\t\t\t\t\t\t\t\tゴディバ ジャパンは2027年1月1日から、「2027ニューイヤー ハッピーバッグ」を全国のゴディバショップ、ゴディバアウトレット店、ゴディバ オンラインショップで数量限定販売する。 【「2027ニューイヤー ハッピーバ...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/717359/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2026-12-31",
+      "tags": [
+        "アウトレット"
+      ]
+    },
+    {
+      "id": "diamond-63cc1506",
+      "title": "2027年、正月三が日を休むスーパーは？ 働きやすさや採用面でも注目",
+      "url": "https://diamond-rm.net/management/businessplan/567683/",
       "source": "diamond-chain",
       "sourceName": "DCS",
-      "category": "sales-promotion",
+      "category": "経営戦略",
       "date": "2026-12-30",
       "tags": [
-        "食品スーパー",
-        "スーパー",
-        "食品",
-        "PB"
+        "スーパー"
       ]
     },
     {
@@ -96,6 +105,21 @@
       "tags": []
     },
     {
+      "id": "diamond-8e59ad4c",
+      "title": "物価高でも売れる！ 食品スーパー・生協4者が明かす2026年“付加価値型PB”売れ筋",
+      "url": "https://diamond-rm.net/sales-promotion/568093/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-30",
+      "tags": [
+        "食品スーパー",
+        "スーパー",
+        "食品",
+        "PB"
+      ]
+    },
+    {
       "id": "diamond-7ac5aabb",
       "title": "元ラリードライバーが創業！福島県民に愛されて50年、ホームセンター「ダイユーエイト」の世界",
       "url": "https://diamond-rm.net/life-career/568203/",
@@ -122,25 +146,13 @@
     },
     {
       "id": "ssnp-f160e1cb",
-      "title": "【藤一番】新春限定「正月らーめん」など全13種を5日間限定で販売、先着2.5万人にフリーパス配布も\n\t\t\t\t\t\t\t\t\t\t\t\t名古屋らーめん「藤一番」は、2027年1月1日から1月5日までの5日間、新春限定メニュー全13種を販売する。期間中は「トッピングフリーパス」の配布や、元日限定の子ども向けプレゼント企画も実施する。 ラインアップは、「正月...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "【藤一番】新春限定「正月らーめん」など全13種を5日間限定で販売、先着2.5万人にフリーパス配布も\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/foodservice/717745/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "foodservice",
       "date": "2026-12-30",
       "tags": []
-    },
-    {
-      "id": "diamond-63cc1506",
-      "title": "2027年、正月三が日を休むスーパーは？ 働きやすさや採用面でも注目",
-      "url": "https://diamond-rm.net/management/businessplan/567683/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-30",
-      "tags": [
-        "スーパー"
-      ]
     },
     {
       "id": "diamond-6af12b28",
@@ -938,18 +950,6 @@
       ]
     },
     {
-      "id": "diamond-178cd6ef",
-      "title": "ジョイフル本田とアークランズ、経営統合で最終合意！27年6月に「アークジョイHD」発足へ",
-      "url": "https://diamond-rm.net/management/568601/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-25",
-      "tags": [
-        "統合"
-      ]
-    },
-    {
       "id": "diamond-03a8d197",
       "title": "イズミ、愛媛県初の「ゆめタウン四国中央」を27年春に開業【週刊スーパーマーケットニュース】",
       "url": "https://diamond-rm.net/store/568221/",
@@ -1142,6 +1142,18 @@
       "date": "2026-12-25",
       "tags": [
         "マクドナルド"
+      ]
+    },
+    {
+      "id": "diamond-178cd6ef",
+      "title": "ジョイフル本田とアークランズ、経営統合で最終合意！27年6月に「アークジョイHD」発足へ",
+      "url": "https://diamond-rm.net/management/568601/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-25",
+      "tags": [
+        "統合"
       ]
     },
     {
@@ -3440,18 +3452,6 @@
         "はるやま",
         "オープン",
         "イオン"
-      ]
-    },
-    {
-      "id": "ryutsuu-f2b1d6d9",
-      "title": "カンリー／「お客様はなぜ口コミを書くのか？1200人調査で分かったきっかけ」セミナー1月8・12・13日開催",
-      "url": "https://www.ryutsuu.biz/seminar/s121873.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "seminar",
-      "date": "2026-12-18",
-      "tags": [
-        "PR"
       ]
     }
   ]
