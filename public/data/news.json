@@ -1,6 +1,43 @@
 {
-  "lastUpdated": "2026-12-31T13:46:05.932Z",
+  "lastUpdated": "2026-12-31T23:01:40.808Z",
   "items": [
+    {
+      "id": "diamond-7b58b10d",
+      "title": "実は日本初のホームセンター!? 離島の暮らしも支える島根発祥の「ジュンテンドー」の世界",
+      "url": "https://diamond-rm.net/life-career/568418/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2027-01-01",
+      "tags": [
+        "ホームセンター"
+      ]
+    },
+    {
+      "id": "diamond-7aa8d0c1",
+      "title": "「粉もん」以上にパンが好き!? パン支出額ランキング、1～4位を関西勢が独占！",
+      "url": "https://diamond-rm.net/life-career/life/567688/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "id": "diamond-ffc2a208",
+      "title": "ロピア出店の「福岡マリノア」、愛媛初の「ゆめタウン」も！ 2027年開業SCの最新動向",
+      "url": "https://diamond-rm.net/store/568469/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "店舗",
+      "date": "2027-01-01",
+      "tags": [
+        "ロピア",
+        "SC",
+        "出店",
+        "開業"
+      ]
+    },
     {
       "id": "diamond-2dbf77e0",
       "title": "コンビニの競争は新たな局面へ！セブン、ファミマ、ローソンの2026年を振り返る",
@@ -95,18 +132,6 @@
       "tags": []
     },
     {
-      "id": "diamond-63cc1506",
-      "title": "2027年、正月三が日を休むスーパーは？ 働きやすさや採用面でも注目",
-      "url": "https://diamond-rm.net/management/businessplan/567683/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-30",
-      "tags": [
-        "スーパー"
-      ]
-    },
-    {
       "id": "diamond-05a8cbf2",
       "title": "第２５４回　コロナ禍の時代に",
       "url": "https://diamond-rm.net/life-career/546398/",
@@ -139,6 +164,18 @@
       "tags": []
     },
     {
+      "id": "diamond-63cc1506",
+      "title": "2027年、正月三が日を休むスーパーは？ 働きやすさや採用面でも注目",
+      "url": "https://diamond-rm.net/management/businessplan/567683/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-30",
+      "tags": [
+        "スーパー"
+      ]
+    },
+    {
       "id": "diamond-8e59ad4c",
       "title": "物価高でも売れる！ 食品スーパー・生協4者が明かす2026年“付加価値型PB”売れ筋",
       "url": "https://diamond-rm.net/sales-promotion/568093/",
@@ -151,18 +188,6 @@
         "スーパー",
         "食品",
         "PB"
-      ]
-    },
-    {
-      "id": "diamond-7ac5aabb",
-      "title": "元ラリードライバーが創業！福島県民に愛されて50年、ホームセンター「ダイユーエイト」の世界",
-      "url": "https://diamond-rm.net/life-career/568203/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-30",
-      "tags": [
-        "ホームセンター"
       ]
     },
     {
@@ -186,6 +211,18 @@
       "tags": []
     },
     {
+      "id": "diamond-7ac5aabb",
+      "title": "元ラリードライバーが創業！福島県民に愛されて50年、ホームセンター「ダイユーエイト」の世界",
+      "url": "https://diamond-rm.net/life-career/568203/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-30",
+      "tags": [
+        "ホームセンター"
+      ]
+    },
+    {
       "id": "diamond-6af12b28",
       "title": "北海道「スーパーアークス」の鮨の性能がバグりすぎている…！これで10貫998円!?",
       "url": "https://diamond-rm.net/sales-promotion/568084/",
@@ -195,18 +232,6 @@
       "date": "2026-12-29",
       "tags": [
         "スーパー"
-      ]
-    },
-    {
-      "id": "diamond-183eb34a",
-      "title": "第２５３回　「外食産業元年」",
-      "url": "https://diamond-rm.net/life-career/546397/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-29",
-      "tags": [
-        "外食"
       ]
     },
     {
@@ -295,6 +320,18 @@
       "category": "菓子",
       "date": "2026-12-29",
       "tags": []
+    },
+    {
+      "id": "diamond-183eb34a",
+      "title": "第２５３回　「外食産業元年」",
+      "url": "https://diamond-rm.net/life-career/546397/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-29",
+      "tags": [
+        "外食"
+      ]
     },
     {
       "id": "diamond-9aff872a",
@@ -3412,39 +3449,6 @@
       "category": "foodservice",
       "date": "2026-12-19",
       "tags": []
-    },
-    {
-      "id": "diamond-45d24a56",
-      "title": "1カ月で6万パック超を販売した商品が1位に！成城石井の2026ヒットランキングTOP10",
-      "url": "https://diamond-rm.net/sales-promotion/567624/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "id": "diamond-f964a887",
-      "title": "流通秀書　第60回『日本の流通理論』　片山又一郎/著",
-      "url": "https://diamond-rm.net/life-career/560398/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "id": "diamond-35adce52",
-      "title": "独断と偏見で選ぶスーパーマーケットとホームセンターの「今年の漢字」",
-      "url": "https://diamond-rm.net/life-career/567643/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-19",
-      "tags": [
-        "ホームセンター",
-        "スーパー"
-      ]
     }
   ]
 }
