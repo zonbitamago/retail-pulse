@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2027-01-01T14:20:12.824Z",
+  "lastUpdated": "2027-01-01T23:07:26.221Z",
   "items": [
+    {
+      "id": "diamond-c1e37cc3",
+      "title": "フォロワー数で見る小売各社のSNS事情  支持を集めるアカウントはどれ？",
+      "url": "https://diamond-rm.net/technology/568534/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "テクノロジー",
+      "date": "2027-01-02",
+      "tags": [
+        "SNS"
+      ]
+    },
+    {
+      "id": "diamond-4c3017f9",
+      "title": "食パンでもミニクロワッサンでもない！ 近畿ライフ「小麦の郷」売上の圧倒的1位は？",
+      "url": "https://diamond-rm.net/life-career/life/567532/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2027-01-02",
+      "tags": [
+        "ライフ"
+      ]
+    },
+    {
+      "id": "diamond-bb79a121",
+      "title": "ホームセンターの理想形は沖縄にあった！県民に愛され続ける「メイクマン」の世界",
+      "url": "https://diamond-rm.net/life-career/568452/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2027-01-02",
+      "tags": [
+        "ホームセンター"
+      ]
+    },
     {
       "id": "diamond-ffc2a208",
       "title": "ロピア出店の「福岡マリノア」、愛媛初の「ゆめタウン」も！ 2027年開業SCの最新動向",
@@ -87,43 +123,6 @@
       "tags": []
     },
     {
-      "id": "diamond-2dbf77e0",
-      "title": "コンビニの競争は新たな局面へ！セブン、ファミマ、ローソンの2026年を振り返る",
-      "url": "https://diamond-rm.net/management/567733/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "経営戦略",
-      "date": "2026-12-31",
-      "tags": [
-        "ローソン",
-        "コンビニ"
-      ]
-    },
-    {
-      "id": "diamond-e1a74c92",
-      "title": "近畿ライフの「神総菜」売上ベスト5！　第1位に輝いたのは意外なあの商品",
-      "url": "https://diamond-rm.net/life-career/life/567524/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-31",
-      "tags": [
-        "ライフ"
-      ]
-    },
-    {
-      "id": "diamond-f0ce4dac",
-      "title": "仏壇から除雪機まで！北海道の超巨大ホームセンター「ジョイフルエーケー」の世界",
-      "url": "https://diamond-rm.net/life-career/568213/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-31",
-      "tags": [
-        "ホームセンター"
-      ]
-    },
-    {
       "id": "diamond-75b7c2a7",
       "title": "第２５５回　「牛丼の父」と「ミスター牛丼」",
       "url": "https://diamond-rm.net/life-career/546399/",
@@ -142,6 +141,43 @@
       "category": "life-career",
       "date": "2026-12-31",
       "tags": []
+    },
+    {
+      "id": "diamond-e1a74c92",
+      "title": "近畿ライフの「神総菜」売上ベスト5！　第1位に輝いたのは意外なあの商品",
+      "url": "https://diamond-rm.net/life-career/life/567524/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-31",
+      "tags": [
+        "ライフ"
+      ]
+    },
+    {
+      "id": "diamond-2dbf77e0",
+      "title": "コンビニの競争は新たな局面へ！セブン、ファミマ、ローソンの2026年を振り返る",
+      "url": "https://diamond-rm.net/management/567733/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "経営戦略",
+      "date": "2026-12-31",
+      "tags": [
+        "ローソン",
+        "コンビニ"
+      ]
+    },
+    {
+      "id": "diamond-f0ce4dac",
+      "title": "仏壇から除雪機まで！北海道の超巨大ホームセンター「ジョイフルエーケー」の世界",
+      "url": "https://diamond-rm.net/life-career/568213/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-31",
+      "tags": [
+        "ホームセンター"
+      ]
     },
     {
       "id": "ssnp-539906b5",
@@ -198,16 +234,6 @@
       ]
     },
     {
-      "id": "diamond-da00f543",
-      "title": "居酒屋での一言に導かれ　愛媛・大三島で絶品海鮮丼",
-      "url": "https://diamond-rm.net/life-career/life/559600/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-30",
-      "tags": []
-    },
-    {
       "id": "diamond-63cc1506",
       "title": "2027年、正月三が日を休むスーパーは？ 働きやすさや採用面でも注目",
       "url": "https://diamond-rm.net/management/businessplan/567683/",
@@ -251,6 +277,16 @@
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "foodservice",
+      "date": "2026-12-30",
+      "tags": []
+    },
+    {
+      "id": "diamond-da00f543",
+      "title": "居酒屋での一言に導かれ　愛媛・大三島で絶品海鮮丼",
+      "url": "https://diamond-rm.net/life-career/life/559600/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
       "date": "2026-12-30",
       "tags": []
     },
@@ -1828,18 +1864,6 @@
       ]
     },
     {
-      "id": "diamond-fcac582c",
-      "title": "なぜイトーヨーカ堂は「紙の雑誌」をつくったのか？「はとぼん」誕生の舞台裏",
-      "url": "https://diamond-rm.net/technology/567812/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "テクノロジー",
-      "date": "2026-12-23",
-      "tags": [
-        "イトーヨーカ堂"
-      ]
-    },
-    {
       "id": "diamond-37fb0eb9",
       "title": "ホームセンター月次実績＝2026年11月度",
       "url": "https://diamond-rm.net/retaildata/568002/",
@@ -2107,6 +2131,18 @@
       "category": "foodservice",
       "date": "2026-12-23",
       "tags": []
+    },
+    {
+      "id": "diamond-fcac582c",
+      "title": "なぜイトーヨーカ堂は「紙の雑誌」をつくったのか？「はとぼん」誕生の舞台裏",
+      "url": "https://diamond-rm.net/technology/567812/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "テクノロジー",
+      "date": "2026-12-23",
+      "tags": [
+        "イトーヨーカ堂"
+      ]
     },
     {
       "id": "diamond-6436a639",
@@ -3418,41 +3454,6 @@
       "category": "流通",
       "date": "2026-12-20",
       "tags": []
-    },
-    {
-      "id": "ssnp-57cf6806",
-      "title": "【赤城乳業】クリームチーズ「キリ」を再現したアイス「クリームチーズアイス リッチな濃厚仕立て」発売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/milk/716409/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "milk",
-      "date": "2026-12-20",
-      "tags": []
-    },
-    {
-      "id": "diamond-6f369c8c",
-      "title": "実はふるさと納税でもらえる！ロピア、成城石井、カインズなど人気小売の名品10選",
-      "url": "https://diamond-rm.net/sales-promotion/567728/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-20",
-      "tags": [
-        "カインズ",
-        "ロピア"
-      ]
-    },
-    {
-      "id": "diamond-0251b212",
-      "title": "オークワ、パート・アルバイト採用にAI面接を導入【週刊リテールテック】",
-      "url": "https://diamond-rm.net/technology/567543/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "テクノロジー",
-      "date": "2026-12-19",
-      "tags": [
-        "AI"
-      ]
     }
   ]
 }
