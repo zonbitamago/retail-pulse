@@ -1,28 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T23:01:40.808Z",
+  "lastUpdated": "2027-01-01T04:56:37.511Z",
   "items": [
-    {
-      "id": "diamond-7b58b10d",
-      "title": "実は日本初のホームセンター!? 離島の暮らしも支える島根発祥の「ジュンテンドー」の世界",
-      "url": "https://diamond-rm.net/life-career/568418/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2027-01-01",
-      "tags": [
-        "ホームセンター"
-      ]
-    },
-    {
-      "id": "diamond-7aa8d0c1",
-      "title": "「粉もん」以上にパンが好き!? パン支出額ランキング、1～4位を関西勢が独占！",
-      "url": "https://diamond-rm.net/life-career/life/567688/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2027-01-01",
-      "tags": []
-    },
     {
       "id": "diamond-ffc2a208",
       "title": "ロピア出店の「福岡マリノア」、愛媛初の「ゆめタウン」も！ 2027年開業SCの最新動向",
@@ -37,6 +15,50 @@
         "出店",
         "開業"
       ]
+    },
+    {
+      "id": "diamond-7aa8d0c1",
+      "title": "「粉もん」以上にパンが好き!? パン支出額ランキング、1～4位を関西勢が独占！",
+      "url": "https://diamond-rm.net/life-career/life/567688/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "id": "diamond-7b58b10d",
+      "title": "実は日本初のホームセンター!? 離島の暮らしも支える島根発祥の「ジュンテンドー」の世界",
+      "url": "https://diamond-rm.net/life-career/568418/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2027-01-01",
+      "tags": [
+        "ホームセンター"
+      ]
+    },
+    {
+      "id": "ssnp-af4ae2ca",
+      "title": "1982年1月22日、全国各地の学校給食にカレーライス　昭和の茶の間と教室が育んだ“国民食”【食品産業あの日あの時】\n\t\t\t\t\t\t\t\t\t\t\t\t「おせちもいいけど、カレーもね!」 1976年(昭和51年)の年末年始、日本の茶の間に流れたひとつのテレビCMが、それまでの正月の食卓の風景に新しい風を吹き込んだ。当時絶大な人気を集めていたキャンディーズ(伊藤蘭さん、田...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/seasoning/718812/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "調味料",
+      "date": "2027-01-01",
+      "tags": [
+        "食品"
+      ]
+    },
+    {
+      "id": "ssnp-a5a065a3",
+      "title": "【1月2日発売】とんかつ「かつ雅」の2027福袋、5,000円分クーポン+おみくじ券やグッズ付き\n\t\t\t\t\t\t\t\t\t\t\t\t愛知県内で展開するとんかつチェーン「かつ雅」(全13店舗)は、2027年1月2日から「クーポンだけで元が取れちゃう!かつ雅2027福袋」を数量限定で販売する。なくなり次第終了。 価格は税込5,000円(1人1袋まで)。販...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/foodservice/717584/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "foodservice",
+      "date": "2027-01-01",
+      "tags": []
     },
     {
       "id": "diamond-2dbf77e0",
@@ -76,16 +98,6 @@
       ]
     },
     {
-      "id": "diamond-831d27c1",
-      "title": "噂は本当か？ 富山の回転寿司で白エビをほおばる",
-      "url": "https://diamond-rm.net/life-career/life/559612/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "life-career",
-      "date": "2026-12-31",
-      "tags": []
-    },
-    {
       "id": "diamond-75b7c2a7",
       "title": "第２５５回　「牛丼の父」と「ミスター牛丼」",
       "url": "https://diamond-rm.net/life-career/546399/",
@@ -96,29 +108,35 @@
       "tags": []
     },
     {
+      "id": "diamond-831d27c1",
+      "title": "噂は本当か？ 富山の回転寿司で白エビをほおばる",
+      "url": "https://diamond-rm.net/life-career/life/559612/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2026-12-31",
+      "tags": []
+    },
+    {
       "id": "ssnp-539906b5",
-      "title": "【森永製菓×ビアードパパ】「パイシュークリーム」の味わいを再現したチョコボールなど3品を1月12日発売\n\t\t\t\t\t\t\t\t\t\t\t\t森永製菓は、シュークリーム専門店「ビアードパパの作りたて工房」とコラボレーションした菓子3品を、2027年1月12日から期間限定で発売する。なくなり次第終了。 今回は「チョコボール」「ガレットサンド」「ミルクキャラメル」...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "【森永製菓×ビアードパパ】「パイシュークリーム」の味わいを再現したチョコボールなど3品を1月12日発売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/snack/718792/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "菓子",
       "date": "2026-12-31",
-      "tags": [
-        "専門店",
-        "菓子"
-      ]
+      "tags": []
     },
     {
       "id": "ssnp-28c55b28",
-      "title": "ルタオ公式通販、福袋「ルタオハッピーバッグ2027」全6種を1月1日発売 税込5,500円～1万8,000円\n\t\t\t\t\t\t\t\t\t\t\t\tケイシイシイが展開する「小樽洋菓子舗ルタオ」は、2027年1月1日から公式オンラインショップで、限定スイーツやオリジナルノベルティを詰め合わせた福袋「ルタオハッピーバッグ2027」全6種を販売する。売り切れ次第終了となる...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "ルタオ公式通販、福袋「ルタオハッピーバッグ2027」全6種を1月1日発売 税込5,500円～1万8,000円\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/snack/718772/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "菓子",
       "date": "2026-12-31",
       "tags": [
-        "通販",
-        "菓子"
+        "通販"
       ]
     },
     {
@@ -223,18 +241,6 @@
       ]
     },
     {
-      "id": "diamond-6af12b28",
-      "title": "北海道「スーパーアークス」の鮨の性能がバグりすぎている…！これで10貫998円!?",
-      "url": "https://diamond-rm.net/sales-promotion/568084/",
-      "source": "diamond-chain",
-      "sourceName": "DCS",
-      "category": "sales-promotion",
-      "date": "2026-12-29",
-      "tags": [
-        "スーパー"
-      ]
-    },
-    {
       "id": "diamond-bc4919df",
       "title": "【動画】12月4週目の注目ニュースまとめ、各社新規事業への展開など多く",
       "url": "https://diamond-rm.net/management/businessplan/568688/",
@@ -254,6 +260,18 @@
       "date": "2026-12-29",
       "tags": [
         "食品"
+      ]
+    },
+    {
+      "id": "diamond-6af12b28",
+      "title": "北海道「スーパーアークス」の鮨の性能がバグりすぎている…！これで10貫998円!?",
+      "url": "https://diamond-rm.net/sales-promotion/568084/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "sales-promotion",
+      "date": "2026-12-29",
+      "tags": [
+        "スーパー"
       ]
     },
     {
@@ -3427,26 +3445,6 @@
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "菓子",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "id": "ssnp-f794afff",
-      "title": "【上高地あずさ珈琲】ドリンクチケットだけで元が取れる!総額13,000円相当が詰まった2027年の福袋を数量限定で発売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/716194/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "id": "ssnp-b85be247",
-      "title": "ジ アレイ、福袋「2027 HAPPY BAG」発売　2500円分のドリンクチケットやトートバッグ、ティーバッグ入りで3200円\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/foodservice/717394/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "foodservice",
       "date": "2026-12-19",
       "tags": []
     }
