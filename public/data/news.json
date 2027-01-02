@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T23:07:26.221Z",
+  "lastUpdated": "2027-01-02T04:28:44.710Z",
   "items": [
     {
       "id": "diamond-c1e37cc3",
@@ -35,6 +35,41 @@
       "date": "2027-01-02",
       "tags": [
         "ホームセンター"
+      ]
+    },
+    {
+      "id": "diamond-30252047",
+      "title": "流通秀書　第62回『未来への決断』　P.F.ドラッカー/著",
+      "url": "https://diamond-rm.net/life-career/561133/",
+      "source": "diamond-chain",
+      "sourceName": "DCS",
+      "category": "life-career",
+      "date": "2027-01-02",
+      "tags": []
+    },
+    {
+      "id": "ssnp-23e67109",
+      "title": "シルバニアファミリーのバレンタイン商品が登場、絵本型のボックスやバスケット缶など\n\t\t\t\t\t\t\t\t\t\t\t\tレガロは、2027年1月15日から順次、全国の百貨店･バラエティショップなどでバレンタインコレクション「Sylvanian Families 2027 CHOCOLAT COLLECTION」全7アイテムを発売する。 絵...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/718423/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2027-01-02",
+      "tags": [
+        "百貨店",
+        "EC"
+      ]
+    },
+    {
+      "id": "ssnp-3eac77f2",
+      "title": "【キル フェ ボン】冬メニュー第2弾を順次発売、淡雪や白柳ネーブルのタルトなど全9品を展開\n\t\t\t\t\t\t\t\t\t\t\t\tタルト専門店「キル フェ ボン」は、2027年1月8日から冬メニュー第2弾の販売を順次開始する。旬を迎えるイチゴや冬の柑橘を使ったタルト全9品を取りそろえる。 【「キル フェ ボン」冬メニュー第2弾 全9品の画像はこちら...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "url": "https://www.ssnp.co.jp/snack/717340/",
+      "source": "ssnp",
+      "sourceName": "食品産業新聞",
+      "category": "菓子",
+      "date": "2027-01-02",
+      "tags": [
+        "専門店"
       ]
     },
     {
@@ -76,29 +111,25 @@
     },
     {
       "id": "ssnp-fbf14c99",
-      "title": "【2027年食品業界展望】価格転嫁の先に何を見据えるか　食の豊かさを次代につなぐ投資\n\t\t\t\t\t\t\t\t\t\t\t\t原材料や人件費、物流費などの上昇が続く中、食品企業の対応はコスト削減や価格改定にとどまらない。原料の安定調達や環境負荷の低減、社会課題の解決に向けた商品開発など、将来を見据えた投資の重要性が増している。 茶原料の価格が高...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "【2027年食品業界展望】価格転嫁の先に何を見据えるか　食の豊かさを次代につなぐ投資\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/etc/718819/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "etc",
       "date": "2027-01-01",
       "tags": [
-        "価格改定",
-        "物流",
         "食品"
       ]
     },
     {
       "id": "ssnp-03388856",
-      "title": "【バターステイツ】あまおうソース入りの生ショコラケーキ、「ストロベリーシーズン」を1月2日から発売\n\t\t\t\t\t\t\t\t\t\t\t\tグレープストーンが展開するバタークッキー専門店「バターステイツ by銀のぶどう」は、2027年1月2日から「『ストロベリーシーズン』あまおうソースとろける苺の生ショコラケーキ」を5月末頃までの期間限定で発売する。 【画像...\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
+      "title": "【バターステイツ】あまおうソース入りの生ショコラケーキ、「ストロベリーシーズン」を1月2日から発売\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
       "url": "https://www.ssnp.co.jp/snack/718783/",
       "source": "ssnp",
       "sourceName": "食品産業新聞",
       "category": "菓子",
       "date": "2027-01-01",
-      "tags": [
-        "専門店"
-      ]
+      "tags": []
     },
     {
       "id": "ssnp-af4ae2ca",
@@ -3420,40 +3451,6 @@
         "いなげや",
         "売上高"
       ]
-    },
-    {
-      "id": "ryutsuu-81440d26",
-      "title": "東急ストア／11月の売上高163億円、既存店0.8％減",
-      "url": "https://www.ryutsuu.biz/sales/s122114.html",
-      "source": "ryutsuu",
-      "sourceName": "流通ニュース",
-      "category": "売上",
-      "date": "2026-12-21",
-      "tags": [
-        "売上高"
-      ]
-    },
-    {
-      "id": "ssnp-891ed12d",
-      "title": "マクドナルド、すべての子どもたちに挑戦の機会を　ハンバーガーづくりとサッカーで広がる笑顔と可能性\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/pr/715978/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "pr",
-      "date": "2026-12-20",
-      "tags": [
-        "マクドナルド"
-      ]
-    },
-    {
-      "id": "ssnp-d8495da8",
-      "title": "【久世福商店】2027年の干支「未」の型抜きバウムなど正月商品展開、気軽に贈れる“プチ御年賀”を提案\n\t\t\t\t\t\t\t\t\t\t\t\t（続きを見る）",
-      "url": "https://www.ssnp.co.jp/distribution/717367/",
-      "source": "ssnp",
-      "sourceName": "食品産業新聞",
-      "category": "流通",
-      "date": "2026-12-20",
-      "tags": []
     }
   ]
 }
